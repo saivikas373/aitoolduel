@@ -476,6 +476,11 @@
       "published": [
         "google-gemini-omni-1-2-flash-video-model-release-2026-11-05"
       ]
+    },
+    {
+      "date": "2026-11-27",
+      "action": "comparison",
+      "slug": "zapier-ai-vs-make-ai"
     }
   ],
   "publishedComparisons": [
@@ -511,7 +516,8 @@
     "elevenlabs vs murf ai",
     "synthesia vs heygen",
     "otter ai vs fireflies ai",
-    "chatpdf vs claude"
+    "chatpdf vs claude",
+    "zapier ai vs make ai"
   ],
   "publishedNews": [
     "ai-tools-weekly-roundup-june-29-2026",
