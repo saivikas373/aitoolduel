@@ -481,6 +481,11 @@
       "date": "2026-11-27",
       "action": "comparison",
       "slug": "zapier-ai-vs-make-ai"
+    },
+    {
+      "date": "2026-11-27",
+      "action": "news",
+      "slug": "nvidia-tsmc-asml-ai-chip-supply-chain-explained"
     }
   ],
   "publishedComparisons": [
@@ -557,7 +562,8 @@
     "claude-4-opus-release-november-2026",
     "openai-gpt-6-cyber-launch-2026-11-05",
     "openai-images-2-6-nov2026",
-    "google-gemini-omni-1-2-flash-video-model-release-2026-11-05"
+    "google-gemini-omni-1-2-flash-video-model-release-2026-11-05",
+    "nvidia-tsmc-asml-ai-chip-supply-chain-explained"
   ],
   "publishedLaunches": [
     {
@@ -610,7 +616,7 @@
     },
     {
       "provider": "OpenAI",
-      "modelName": "Jalapeño",
+      "modelName": "Jalape\u00f1o",
       "date": "2026-08-25",
       "slug": "openai-jalapeno-model-launch-2026-08-28"
     },

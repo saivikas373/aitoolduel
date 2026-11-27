@@ -13,6 +13,88 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "nvidia-tsmc-asml-ai-chip-supply-chain-explained",
+    "title": "Who Actually Makes the AI Chip? Nvidia, TSMC, ASML and the Rest of the Supply Chain",
+    "metaTitle": "Nvidia, TSMC, ASML: How the AI Chip Supply Chain Really Works",
+    "metaDescription": "Nvidia designs the GPU, but it never touches silicon. Here's who actually builds the chips powering the AI boom — TSMC, ASML, SK Hynix, Samsung, Micron, and more.",
+    "date": "2026-11-27",
+    "category": "Industry News",
+    "badge": "Explainer",
+    "summary": "Every AI boom headline says \"Nvidia.\" But Nvidia doesn't own a single chip factory. Behind every GPU is a chain of companies — a lithography monopolist, a foundry giant, three memory makers, and a web of packaging and equipment suppliers — each one a potential chokepoint for the entire industry.",
+    "sections": [
+      {
+        "h2": "Nvidia Designs. It Does Not Manufacture.",
+        "paragraphs": [
+          "Nvidia is what the industry calls a \"fabless\" chip company: its engineers design the architecture, the circuitry, and the software stack that makes a GPU useful for AI workloads, but Nvidia owns no fabrication plants (\"fabs\"). Every physical chip it sells — from the Blackwell generation to the newer Rubin architecture — is manufactured entirely by outside partners.",
+          "This is the same model used by most major chip designers today (AMD, Qualcomm, and Apple's custom silicon all work this way), as opposed to companies like Intel or Samsung that both design and fabricate their own chips. Being fabless lets Nvidia focus its spending on design and software rather than the tens of billions of dollars a leading-edge fab costs to build.",
+          "The tradeoff is dependency: Nvidia's entire roadmap is only as fast as its manufacturing partners can go, and a disruption anywhere in that chain becomes Nvidia's problem too."
+        ]
+      },
+      {
+        "h2": "TSMC: The Foundry That Actually Builds the Silicon",
+        "paragraphs": [
+          "Taiwan Semiconductor Manufacturing Company (TSMC) is the world's largest contract chip manufacturer, and it is the company that physically fabricates Nvidia's GPUs on advanced process nodes (3-nanometer-class processes for the current generation). TSMC doesn't design chips for itself — it builds designs handed to it by customers like Nvidia, Apple, and AMD, running hundreds of their production lines in parallel.",
+          "TSMC's role doesn't stop at the raw silicon die. Modern AI chips also need advanced packaging — stacking and interconnecting multiple chiplets and memory stacks into one finished module — and TSMC's CoWoS (Chip-on-Wafer-on-Substrate) packaging lines have become one of the tightest bottlenecks in the entire AI buildout, reportedly with Nvidia alone absorbing a large share of TSMC's total CoWoS capacity.",
+          "Because TSMC's most advanced fabs are concentrated in Taiwan, the entire AI industry's chip output is geographically concentrated in a single region — a point of concern that has pushed TSMC to begin building fabs in Arizona and Japan as well."
+        ]
+      },
+      {
+        "h2": "ASML: The One Company Nobody Can Work Around",
+        "paragraphs": [
+          "Underneath TSMC sits a company most consumers have never heard of: ASML, a Dutch manufacturer that is the world's sole supplier of extreme ultraviolet (EUV) lithography machines — the room-sized equipment required to print the smallest, most advanced transistor patterns onto silicon wafers.",
+          "There is no second source. Every leading-edge chip fab on Earth, whether run by TSMC, Samsung, or Intel, depends on machines bought from ASML. Each EUV system costs well over $100 million and takes months to install and calibrate, which makes ASML both the quietest and arguably the most irreplaceable link in the entire AI hardware chain.",
+          "This single point of dependency is also why EUV lithography equipment has become a focal point of export-control policy between the US, the Netherlands, and China — whoever controls access to ASML's machines effectively controls who can build cutting-edge AI chips at all."
+        ]
+      },
+      {
+        "h2": "The Memory Makers: SK Hynix, Samsung, and Micron",
+        "paragraphs": [
+          "A modern AI GPU is not just a processor — it's a processor glued to an enormous stack of high-bandwidth memory (HBM) that feeds it data fast enough to keep its compute cores busy. That memory is not made by Nvidia or TSMC at all. It comes from three memory specialists: SK Hynix, Samsung, and Micron.",
+          "HBM has become arguably the tightest constraint in the whole AI chip supply chain during 2026, with reports of all three memory makers raising contract prices as demand for the newest HBM4 generation has outpaced available supply. Nvidia has reportedly pushed TSMC itself to help produce custom memory components, a move that — if it continues — could shift some of memory's bargaining power away from the traditional Korean memory giants.",
+          "In short: even if TSMC has fab capacity free and ASML's machines are humming, a shortage of HBM alone can bottleneck how many finished AI chips actually reach the market."
+        ]
+      },
+      {
+        "h2": "The Supporting Cast: Equipment, Packaging, and Design Software",
+        "paragraphs": [
+          "Beyond the headline names, a long list of specialized companies keeps the chain moving. Applied Materials, Lam Research, and Tokyo Electron build the deposition, etching, and other wafer-processing equipment that fills out the rest of a fab alongside ASML's lithography tools.",
+          "Outsourced assembly and test (OSAT) companies like ASE Technology and Amkor handle final packaging and testing steps that fabs like TSMC don't fully absorb in-house. And before any of this physical work happens, Nvidia's own chip designs are built using electronic design automation (EDA) software from Synopsys and Cadence — the tools that let engineers simulate and verify a chip design before committing it to an extremely expensive manufacturing run.",
+          "None of these companies make headlines the way Nvidia does, but a slowdown at any one of them — an equipment delivery delay, a packaging capacity crunch, a software licensing dispute — can just as easily delay the next generation of AI chips as a problem at Nvidia or TSMC themselves."
+        ]
+      },
+      {
+        "h2": "Why This Matters: A Chain Is Only as Strong as Its Tightest Link",
+        "paragraphs": [
+          "The popular narrative treats \"Nvidia\" as shorthand for the entire AI hardware boom, but the reality is a tightly interdependent global supply chain where no single company — not even Nvidia — controls the full process. A shortage at any one step (HBM memory, CoWoS packaging capacity, or EUV lithography tool availability) can throttle the output of the entire industry, regardless of how many GPUs Nvidia wants to sell.",
+          "This is also why AI chip supply has remained so tight even as demand has exploded: expanding capacity at a cutting-edge fab, a packaging line, or a memory plant takes years and tens of billions of dollars, while demand for AI compute has grown far faster than any of these physical bottlenecks can be unstuck.",
+          "Understanding this chain also explains why geopolitics looms so large over AI hardware. Export controls on EUV equipment, TSMC's concentration in Taiwan, and the scramble by the US, Japan, and the EU to build domestic fab capacity are all direct responses to how few companies actually sit at the physical center of the AI boom."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Nvidia manufacture its own AI chips?",
+        "answer": "No. Nvidia is a \"fabless\" company — it designs the chip architecture and software but outsources all physical manufacturing, primarily to TSMC."
+      },
+      {
+        "question": "What exactly does TSMC do for Nvidia?",
+        "answer": "TSMC fabricates the actual silicon dies on its advanced process nodes and performs the advanced packaging (like CoWoS) that combines the processor with memory into a finished module."
+      },
+      {
+        "question": "Why is ASML so important if most people have never heard of it?",
+        "answer": "ASML is the only company in the world that makes EUV lithography machines, which are required to manufacture the most advanced chips. Every leading-edge fab, including TSMC's, depends on ASML's equipment."
+      },
+      {
+        "question": "Who makes the memory used in Nvidia's GPUs?",
+        "answer": "High-bandwidth memory (HBM) for Nvidia's GPUs comes from three specialized memory makers: SK Hynix, Samsung, and Micron — not from Nvidia or TSMC."
+      },
+      {
+        "question": "Why has the AI chip supply chain been so tight?",
+        "answer": "Because AI demand has grown faster than physical capacity at any single bottleneck — HBM memory production, TSMC's advanced packaging lines, or the limited number of EUV lithography machines ASML can produce each year. Expanding any of these takes years and billions of dollars."
+      }
+    ]
+  },
+  {
     "slug": "google-gemini-omni-1-2-flash-video-model-release-2026-11-05",
     "title": "Google Launches Gemini Omni 1.2 Flash for Longer Video Clips",
     "metaTitle": "Gemini Omni 1.2 Flash Launch by Google (2026)",
@@ -85,11 +167,6 @@ export const newsArticles: NewsArticle[] = [
         "answer": "The model was launched on November 5, 2026."
       }
     ]
-  },
-
-  {
-    ",": 0,
-    "sections": []
   },
 
   {
@@ -370,7 +447,8 @@ export const newsArticles: NewsArticle[] = [
     ],
     "faqs": [
       {
-        "question": "November 4, 2026, for approved developers via the OpenAI Platform. General availability expands in waves through Q4 2026. Free-tier users will receive GPT-5-mini in Q1 2027."
+        "question": "When does API access to GPT-5 become available?",
+        "answer": "November 4, 2026, for approved developers via the OpenAI Platform. General availability expands in waves through Q4 2026. Free-tier users will receive GPT-5-mini in Q1 2027."
       },
       {
         "question": "How does GPT-5 pricing compare to GPT-4o?",
