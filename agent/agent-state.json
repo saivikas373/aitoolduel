@@ -486,6 +486,12 @@
       "date": "2026-11-27",
       "action": "news",
       "slug": "nvidia-tsmc-asml-ai-chip-supply-chain-explained"
+    },
+    {
+      "date": "2026-11-28",
+      "action": "launch-check",
+      "found": 1,
+      "published": []
     }
   ],
   "publishedComparisons": [
@@ -616,7 +622,7 @@
     },
     {
       "provider": "OpenAI",
-      "modelName": "Jalape\u00f1o",
+      "modelName": "Jalapeño",
       "date": "2026-08-25",
       "slug": "openai-jalapeno-model-launch-2026-08-28"
     },
