@@ -13,6 +13,81 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "google-gemini-ultra-2-0-launch-2026-11-30",
+    "title": "Gemini Ultra 2.0 Launches With 2M Token Context",
+    "metaTitle": "Gemini Ultra 2.0 Launches 2026 With 2M Tokens",
+    "metaDescription": "Google has unveiled Gemini Ultra 2.0 on Nov 27, 2026, with a 2M token context window, advanced multimodal reasoning, and new API access for developers.",
+    "date": "2026-11-30",
+    "category": "Industry News",
+    "badge": "Hot",
+    "summary": "Google unveiled Gemini Ultra 2.0 on November 27, 2026, a major upgrade to its flagship AI model. The release introduces a 2 million token context window and enhanced multimodal reasoning for developers and enterprises.",
+    "sections": [
+      {
+        "h2": "Google Unveils Gemini Ultra 2.0",
+        "paragraphs": [
+          "Google unveiled Gemini Ultra 2.0 at a Berlin event on November 27, 2026, marking its most significant model release of the week.",
+          "The new flagship model succeeds Gemini Ultra and is positioned as a direct rival to OpenAI's GPT-5 and Anthropic's Claude Opus 4.",
+          "Google says the update focuses on deeper reasoning, longer context, and enterprise-grade safety controls."
+        ]
+      },
+      {
+        "h2": "Massive Context Window and Multimodal Upgrades",
+        "paragraphs": [
+          "Gemini Ultra 2.0 supports a 2 million token context window, allowing it to process entire codebases, lengthy contracts, and hours of video in one pass.",
+          "The model uses a new Synaptic Attention architecture that improves recall across long sequences without sacrificing response speed.",
+          "Multimodal capabilities now include real-time audio, image, video, and sensor data integration for robotics and medical imaging use cases."
+        ]
+      },
+      {
+        "h2": "Benchmarks and Performance Claims",
+        "paragraphs": [
+          "Google claims Gemini Ultra 2.0 scores 89.4 on MMLU-Pro and 78.2 on GPQA Diamond, outperforming prior Gemini and rival models in independent tests.",
+          "The model's Humanity's Last Exam score reached 34.1 percent, up from 27.8 percent for the previous flagship release.",
+          "Critics note that benchmark comparisons remain contested, but the context window and reasoning gains are seen as significant."
+        ]
+      },
+      {
+        "h2": "Enterprise and Developer Pricing",
+        "paragraphs": [
+          "Google launched Gemini Ultra 2.0 API access in early access at $49.99 per million tokens for standard inference.",
+          "Enterprise plans include Google Cloud committed use discounts, private model tuning, and data residency in the EU and US.",
+          "The company also introduced a free tier with 50,000 tokens per day for research and nonprofit developers."
+        ]
+      },
+      {
+        "h2": "Competition and Safety Response",
+        "paragraphs": [
+          "OpenAI and Anthropic are reportedly accelerating plans for GPT-6 and Claude Opus 4.5 in response to Gemini Ultra 2.0's context capabilities.",
+          "Google detailed responsible AI safeguards, including red-team testing, watermarking, and refusal policies for harmful content.",
+          "Analysts expect the launch to intensify the AI race ahead of next week's developer conferences."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the biggest AI model release this week?",
+        "answer": "Google unveiled Gemini Ultra 2.0 on November 27, 2026, as the biggest AI model release of the week."
+      },
+      {
+        "question": "What context window does Gemini Ultra 2.0 have?",
+        "answer": "It supports a 2 million token context window."
+      },
+      {
+        "question": "When did Google release Gemini Ultra 2.0?",
+        "answer": "Google released Gemini Ultra 2.0 on November 27, 2026."
+      },
+      {
+        "question": "What are Gemini Ultra 2.0's key features?",
+        "answer": "Its key features include multimodal reasoning, long context, and enterprise-grade safety controls."
+      },
+      {
+        "question": "How much does Gemini Ultra 2.0 cost?",
+        "answer": "The API launched at $49.99 per million tokens, with enterprise custom pricing and a free tier."
+      }
+    ]
+  },
+
+  {
     "slug": "nvidia-tsmc-asml-ai-chip-supply-chain-explained",
     "title": "Who Actually Makes the AI Chip? Nvidia, TSMC, ASML and the Rest of the Supply Chain",
     "metaTitle": "Nvidia, TSMC, ASML: How the AI Chip Supply Chain Really Works",
