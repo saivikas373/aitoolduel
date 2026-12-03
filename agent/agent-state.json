@@ -497,6 +497,11 @@
       "date": "2026-11-30",
       "action": "news",
       "slug": "google-gemini-ultra-2-0-launch-2026-11-30"
+    },
+    {
+      "date": "2026-12-03",
+      "action": "comparison",
+      "slug": "claude-vs-llama-3"
     }
   ],
   "publishedComparisons": [
@@ -533,7 +538,8 @@
     "synthesia vs heygen",
     "otter ai vs fireflies ai",
     "chatpdf vs claude",
-    "zapier ai vs make ai"
+    "zapier ai vs make ai",
+    "claude vs llama 3"
   ],
   "publishedNews": [
     "ai-tools-weekly-roundup-june-29-2026",
