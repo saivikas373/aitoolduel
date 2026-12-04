@@ -29,8 +29,7 @@ export const newsArticles: NewsArticle[] = [
           "New API parameters include `reasoning_depth` (\"low\"|\"medium\"|\"high\"|\"auto\") controlling latent reasoning compute allocation, `reasoning_trace` (boolean) for audit logs, and `context_cache_key` for the 90% caching discount. The `tools` schema now supports `reasoning_required` flags per function, enabling the model to plan tool sequences internally before execution.",
           "OpenAI published comprehensive migration docs, a new OpenAI Cookbook with 47 Orion-specific recipes, and committed to 18-month support for GPT-5 endpoints. The company also launched a \"Reasoning Certification\" program for developers building high-stakes applications, with the first cohort starting January 15, 2027."
         ]
-      },
-      "faqs': [{"
+      }
     ],
     "faqs": [
       {
