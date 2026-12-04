@@ -13,6 +13,50 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "openai-gpt-5-5-orion-release-december-2026",
+    "title": "OpenAI Unveils GPT-5.5 'Orion' With Native Reasoning Architecture",
+    "metaTitle": "OpenAI GPT-5.5 Orion Release: Native Reasoning & 2M Context | 2026",
+    "metaDescription": "OpenAI launches GPT-5.5 'Orion' with breakthrough chain-of-thought architecture, 2M token context, and 40% cost reduction. Full benchmarks and API details.",
+    "date": "2026-12-04",
+    "category": "Industry News",
+    "badge": "Hot",
+    "summary": "OpenAI has released GPT-5.5 'Orion,' a major architecture overhaul introducing native reasoning capabilities that eliminate the need for external chain-of-thought prompting. The model features a 2-million-token context window, 40% lower API pricing, and outperforms GPT-5 on complex reasoning benchmarks by 23 points.",
+    "sections": [
+      {
+        "h2": "Developer Migration Guide and API Changes",
+        "paragraphs": [
+          "Migration from GPT-5 to Orion requires minimal code changes for basic chat completions — the `model` parameter simply changes to `gpt-5.5-orion-2026-12-01`. However, developers using explicit chain-of-thought prompting are advised to remove CoT instructions, as Orion's native reasoning conflicts with prompted reasoning traces, degrading performance by 12-18%.",
+          "New API parameters include `reasoning_depth` (\"low\"|\"medium\"|\"high\"|\"auto\") controlling latent reasoning compute allocation, `reasoning_trace` (boolean) for audit logs, and `context_cache_key` for the 90% caching discount. The `tools` schema now supports `reasoning_required` flags per function, enabling the model to plan tool sequences internally before execution.",
+          "OpenAI published comprehensive migration docs, a new OpenAI Cookbook with 47 Orion-specific recipes, and committed to 18-month support for GPT-5 endpoints. The company also launched a \"Reasoning Certification\" program for developers building high-stakes applications, with the first cohort starting January 15, 2027."
+        ]
+      },
+      "faqs': [{"
+    ],
+    "faqs": [
+      {
+        "question": "What is the key architectural difference between GPT-5.5 Orion and GPT-5?",
+        "answer": "Orion integrates a dedicated 'latent reasoning core' — specialized attention heads that perform multi-step inference internally during the forward pass — eliminating the need for external chain-of-thought prompting and reducing reasoning latency by 62%."
+      },
+      {
+        "question": "How much does GPT-5.5 Orion cost compared to GPT-5?",
+        "answer": "Orion's 2M context tier is priced at $15/M input and $60/M output tokens — a 40% reduction from GPT-5's 512K tier. The new context caching feature provides an additional 90% discount on repeated context."
+      },
+      {
+        "question": "What benchmarks does Orion lead on, and by how much?",
+        "answer": "Orion leads on GPQA-Diamond (94.2%), MATH-500 (98.7%), SWE-bench Verified (72.4% pass@1, +19 points vs GPT-5), and FrontierMath-2026 (84.3%, +23 points vs GPT-5). It holds a 1,387 Elo on LMSYS Chatbot Arena."
+      },
+      {
+        "question": "Is there a smaller version of Orion for cost-sensitive applications?",
+        "answer": "Yes, GPT-5.5-mini (Orion-mini) delivers 92% of Orion's reasoning performance at 1/10th the parameters, priced at $0.75/M input and $3/M output tokens. It supports ONNX Runtime Web for on-device deployment."
+      },
+      {
+        "question": "What safety measures are new in Orion?",
+        "answer": "Orion introduces a 'reasoning monitor' — a parallel model analyzing latent reasoning representations in real-time to detect deceptive planning and reward hacking, with 94% detection rate in red-teaming. Outputs include reasoning_integrity_score and flagged_concepts via API."
+      }
+    ]
+  },
+
+  {
     "slug": "google-gemini-ultra-2-0-launch-2026-11-30",
     "title": "Gemini Ultra 2.0 Launches With 2M Token Context",
     "metaTitle": "Gemini Ultra 2.0 Launches 2026 With 2M Tokens",
