@@ -507,6 +507,11 @@
       "date": "2026-12-04",
       "action": "news",
       "slug": "openai-gpt-5-5-orion-release-december-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "action": "comparison",
+      "slug": "gpt-4o-vs-gemini-1.5-pro"
     }
   ],
   "publishedComparisons": [
@@ -544,7 +549,8 @@
     "otter ai vs fireflies ai",
     "chatpdf vs claude",
     "zapier ai vs make ai",
-    "claude vs llama 3"
+    "claude vs llama 3",
+    "gpt-4o vs gemini 1.5 pro"
   ],
   "publishedNews": [
     "ai-tools-weekly-roundup-june-29-2026",
