@@ -13,6 +13,73 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "google-ai-nano-banana-3-search-image-creation-2026-12-10",
+    "title": "Google Announces Nano Banana 3 for Search Image Creation and Editing",
+    "metaTitle": "Nano Banana 3 for Search Image Creation and Editing (2026)",
+    "metaDescription": "Google AI announced Nano Banana 3 on 2026-12-08 for creating and editing images in Search, and Google describes it as its best image model yet.",
+    "date": "2026-12-08",
+    "category": "Model Release",
+    "badge": "Breaking",
+    "summary": "Google AI announced Nano Banana 3 on 2026-12-08 for creating and editing images in Search. Google described Nano Banana 3 as its best image model yet.",
+    "sections": [
+      {
+        "h2": "Announcement Overview",
+        "paragraphs": [
+          "Google AI announced Nano Banana 3 on 2026-12-08.",
+          "The model is for creating and editing images in Search.",
+          "Google described Nano Banana 3 as its best image model yet."
+        ]
+      },
+      {
+        "h2": "Purpose and Scope",
+        "paragraphs": [
+          "Nano Banana 3 is a model from Google AI.",
+          "It is for creating images in Search.",
+          "It is also for editing images in Search."
+        ]
+      },
+      {
+        "h2": "Positioning",
+        "paragraphs": [
+          "Google described Nano Banana 3 as its best image model yet.",
+          "That is the positioning statement from the announcement.",
+          "The model name is Nano Banana 3."
+        ]
+      },
+      {
+        "h2": "Key Facts",
+        "paragraphs": [
+          "The provider is Google AI.",
+          "The announced date is 2026-12-08.",
+          "The model is for creating and editing images in Search."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Nano Banana 3?",
+        "answer": "Nano Banana 3 is an AI model announced by Google AI on 2026-12-08 for creating and editing images in Search."
+      },
+      {
+        "question": "What did Google say about Nano Banana 3?",
+        "answer": "Google described Nano Banana 3 as its best image model yet."
+      },
+      {
+        "question": "Where is Nano Banana 3 for creating and editing images?",
+        "answer": "The announcement says Nano Banana 3 is for creating and editing images in Search."
+      },
+      {
+        "question": "When was Nano Banana 3 announced?",
+        "answer": "It was announced on 2026-12-08."
+      },
+      {
+        "question": "Who is the provider of Nano Banana 3?",
+        "answer": "The provider is Google AI."
+      }
+    ]
+  },
+
+  {
     "slug": "openai-gpt-5-5-orion-release-december-2026",
     "title": "OpenAI Unveils GPT-5.5 'Orion' With Native Reasoning Architecture",
     "metaTitle": "OpenAI GPT-5.5 Orion Release: Native Reasoning & 2M Context | 2026",
