@@ -13,6 +13,81 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "google-nano-banana-3-best-image-model-search-2026-12-10",
+    "title": "Google Unveils Nano Banana 3, Its Best Image Model Yet",
+    "metaTitle": "Google Nano Banana 3 Image Model Launches in Search 2026",
+    "metaDescription": "Google has announced Nano Banana 3, its best image model to date, bringing AI image creation and editing directly to Google Search. Details inside.",
+    "date": "2026-12-08",
+    "category": "Model Release",
+    "badge": "Breaking",
+    "summary": "Google announced Nano Banana 3 on December 8, 2026, describing it as its best image model yet. The new model enables image creation and editing directly within Google Search, marking an expansion of generative AI capabilities in the company's core search product.",
+    "sections": [
+      {
+        "h2": "Google Announces Nano Banana 3",
+        "paragraphs": [
+          "On December 8, 2026, Google unveiled Nano Banana 3, an image generation model the company described as its best image model yet. The announcement came via Google's official product blog and positions the model as the latest iteration in Google's image AI lineup.",
+          "Nano Banana 3 is designed to operate within Google Search, allowing users to create and edit images without leaving the search interface. This integration represents a direct embedding of generative image capabilities into Google's core search experience.",
+          "The company did not disclose pricing, availability tiers, or technical benchmarks in its initial announcement. Google characterized the release as a step forward in image quality and capability relative to its previous models."
+        ]
+      },
+      {
+        "h2": "Image Creation and Editing in Search",
+        "paragraphs": [
+          "The defining feature of Nano Banana 3 is its ability to enable image creation and editing within Search. Users can generate new images or modify existing ones as part of their search workflow.",
+          "By placing these tools inside Search, Google is bringing generative image editing to a context where users are already seeking information and visual inspiration. This tightens the connection between search queries and visual output.",
+          "No specific editing tools, file formats, or resolution limits were detailed in the announcement. Google's description remains focused on the high-level capability rather than granular specifications."
+        ]
+      },
+      {
+        "h2": "\"Best Image Model Yet\" and Prior Context",
+        "paragraphs": [
+          "Google described Nano Banana 3 as its best image model yet, a claim that suggests improved performance over earlier image generation systems from the company. The wording implies a meaningful generational upgrade.",
+          "Because the announcement does not include head-to-head comparisons or benchmark scores, the extent of the improvement remains unspecified. Observers can infer progression from the \"best yet\" label, but no metrics are publicly confirmed.",
+          "Prior Google image models have operated in various products, but Nano Banana 3's integration into Search marks a notable shift in deployment strategy for the company's image AI."
+        ]
+      },
+      {
+        "h2": "Availability and Integration Details",
+        "paragraphs": [
+          "Nano Banana 3 was announced through Google's official product and platforms blog, specifically under the Search product category. This signals that the model is tied closely to Google's search infrastructure.",
+          "The model enables both creation and editing functions, meaning users can generate images from scratch or alter existing visuals directly within search results or search interfaces.",
+          "Google did not state a broad rollout date, regional availability, or whether access will be limited to specific user groups or subscription tiers."
+        ]
+      },
+      {
+        "h2": "What Was Not Announced",
+        "paragraphs": [
+          "Alongside the capabilities Google did confirm, several details remain absent from the official announcement. Pricing, API access, usage limits, and technical architecture were not disclosed.",
+          "The company also provided no benchmarks comparing Nano Banana 3 to competing image models or to its own previous releases beyond the qualitative \"best yet\" description.",
+          "Users and developers seeking specifics on latency, resolution, safety filters, or integration options will need to await further communication from Google."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Nano Banana 3?",
+        "answer": "Nano Banana 3 is an image model announced by Google on December 8, 2026, described by the company as its best image model yet."
+      },
+      {
+        "question": "Where can Nano Banana 3 be used?",
+        "answer": "It enables image creation and editing within Google Search."
+      },
+      {
+        "question": "Who announced Nano Banana 3?",
+        "answer": "Google announced the model through its official product blog."
+      },
+      {
+        "question": "When was Nano Banana 3 announced?",
+        "answer": "Google announced Nano Banana 3 on December 8, 2026."
+      },
+      {
+        "question": "What features does Nano Banana 3 have?",
+        "answer": "It supports image creation and editing directly in Search; Google did not disclose additional specific features, pricing, or benchmarks."
+      }
+    ]
+  },
+
+  {
     "slug": "google-ai-nano-banana-3-search-image-creation-2026-12-10",
     "title": "Google Announces Nano Banana 3 for Search Image Creation and Editing",
     "metaTitle": "Nano Banana 3 for Search Image Creation and Editing (2026)",
