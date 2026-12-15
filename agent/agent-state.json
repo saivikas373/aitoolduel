@@ -536,6 +536,11 @@
       "published": [
         "openai-gpt-6-3-astra-announced-2026-12-13"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "action": "comparison",
+      "slug": "cursor-vs-windsurf"
     }
   ],
   "publishedComparisons": [
@@ -574,7 +579,8 @@
     "chatpdf vs claude",
     "zapier ai vs make ai",
     "claude vs llama 3",
-    "gpt-4o vs gemini 1.5 pro"
+    "gpt-4o vs gemini 1.5 pro",
+    "cursor vs windsurf"
   ],
   "publishedNews": [
     "ai-tools-weekly-roundup-june-29-2026",
