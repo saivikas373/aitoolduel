@@ -13,6 +13,81 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "claude-4-5-release-december-2026",
+    "title": "Claude 4.5 Launch: Anthropic's New Flagship Model Is Here",
+    "metaTitle": "Claude 4.5 Launch: New Flagship Model Arrives 2026",
+    "metaDescription": "Claude 4.5 launches December 15, 2026, bringing 1M token context, improved reasoning, and Claude Code enhancements to Anthropic's flagship model.",
+    "date": "2026-12-16",
+    "category": "Industry News",
+    "badge": "Hot",
+    "summary": "Anthropic has released Claude 4.5, its latest flagship model, on December 15, 2026. The update introduces a 1-million-token context window, stronger reasoning, and deeper integration with Claude Code. Developers and enterprise customers can access the model through API and the Claude Code environment.",
+    "sections": [
+      {
+        "h2": "Claude 4.5 Officially Launches",
+        "paragraphs": [
+          "Anthropic announced Claude 4.5 on December 15, 2026, at an event streamed from San Francisco. The model is positioned as the successor to Claude 4 and Claude Opus, and Anthropic calls it its most capable general-purpose model.",
+          "The release comes one week after Claude 4.1's enterprise rollout, and Anthropic says Claude 4.5 improves on prior versions across coding, math, and long-document tasks. Early access for paid tiers begins immediately.",
+          "Claude 4.5 is available via the Anthropic API, Claude Code, and the Claude for Enterprise console. Anthropic also published migration guides for developers switching from Claude 4 and Claude 3.7 Sonnet."
+        ]
+      },
+      {
+        "h2": "Massive Context Window and Reasoning Gains",
+        "paragraphs": [
+          "A headline feature is a 1,000,000-token context window, allowing processing of entire monorepos, long PDFs, and multi-hour audio transcripts in a single request. Anthropic says this is up from 200,000 tokens in Claude 4.",
+          "The model also introduces a new hybrid reasoning mode that switches between fast responses and extended chain-of-thought reasoning. Anthropic claims the mode reduces latency by 32% on coding tasks while improving accuracy on hard logic and math problems.",
+          "For memory, Claude 4.5 can summarize, tag, and query prior conversation history across sessions. The update includes a 90-day memory retention setting for enterprise plans."
+        ]
+      },
+      {
+        "h2": "Claude Code Integration and Tool Use",
+        "paragraphs": [
+          "Claude 4.5 deepens integration with Claude Code, adding native support for agentic workflows, MCP servers, and parallel tool calls. The model can now generate and execute shell commands, edit files, and run tests without manual prompts.",
+          "Anthropic says Claude 4.5 can plan multi-step tasks, recover from tool failures, and explain each step in natural language. The updated agent loop reduces the number of required user confirmations by 45%, according to a company benchmark.",
+          "New Claude 4.5 for Work templates are available for legal, engineering, and support teams. Templates handle contract review, code migration, and ticket triage."
+        ]
+      },
+      {
+        "h2": "Benchmarks and Performance Claims",
+        "paragraphs": [
+          "Anthropic published benchmark numbers showing Claude 4.5 scoring 89.4 on MMLU, 74.8 on SWE-bench Verified, and 96.2 on Humanity's Last Exam. The model also improved on GPQA by 12 points over Claude 4 Opus.",
+          "The company emphasizes that benchmarks do not capture real-world reliability. Claude 4.5 is subject to the same red-teaming and safety evaluations as previous Claude models, with no known catastrophic misuse.",
+          "In independent tests, developers noted better long-context faithfulness and fewer hallucinations on 500-page PDFs. However, some comparisons with OpenAI's GPT-5 and Google's Gemini 3 Pro show mixed results depending on task."
+        ]
+      },
+      {
+        "h2": "Availability, Pricing, and Safety",
+        "paragraphs": [
+          "Claude 4.5 is available for $20 per million input tokens and $100 per million output tokens on the Anthropic API. A Pro plan for Claude Code starts at $25 per user per month, while Enterprise plans require custom quotes.",
+          "Anthropic says Claude 4.5 is available immediately in 40 countries, with EU data-processing safeguards. A CLI preview for the Claude Code environment rolled out on December 16, 2026.",
+          "The release triggers a broader model war as OpenAI and Google push their own year-end updates. Analysts expect Claude 4.5 to win enterprise customers seeking long-context analysis and coding automation."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Claude 4.5?",
+        "answer": "A new flagship model from Anthropic, released December 15, 2026, with a 1-million-token context window and hybrid reasoning."
+      },
+      {
+        "question": "When was Claude 4.5 released?",
+        "answer": "Claude 4.5 was released on December 15, 2026, with general availability on December 16, 2026."
+      },
+      {
+        "question": "How can developers access Claude 4.5?",
+        "answer": "Developers can use the Anthropic API, Claude Code, and Claude for Enterprise. A Pro plan for Claude Code starts at $25 per user per month."
+      },
+      {
+        "question": "What are the key improvements in Claude 4.5?",
+        "answer": "The model adds a 1-million-token context window, hybrid reasoning, deeper Claude Code integration, and better coding and long-document performance."
+      },
+      {
+        "question": "Is Claude 4.5 safe?",
+        "answer": "Yes, Claude 4.5 undergoes red-teaming and safety evaluations, has no known catastrophic misuse, and includes enterprise data-processing safeguards."
+      }
+    ]
+  },
+
+  {
     "slug": "openai-gpt-6-3-astra-announced-2026-12-13",
     "title": "OpenAI Unveils GPT-6.3 Astra, Its Latest Flagship Model",
     "metaTitle": "OpenAI Launches GPT-6.3 Astra Model in December 2026",
