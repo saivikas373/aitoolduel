@@ -541,6 +541,11 @@
       "date": "2026-12-15",
       "action": "comparison",
       "slug": "cursor-vs-windsurf"
+    },
+    {
+      "date": "2026-12-16",
+      "action": "news",
+      "slug": "claude-4-5-release-december-2026"
     }
   ],
   "publishedComparisons": [
@@ -626,7 +631,8 @@
     "openai-gpt-5-5-orion-release-december-2026",
     "google-ai-nano-banana-3-search-image-creation-2026-12-10",
     "google-nano-banana-3-best-image-model-search-2026-12-10",
-    "openai-gpt-6-3-astra-announced-2026-12-13"
+    "openai-gpt-6-3-astra-announced-2026-12-13",
+    "claude-4-5-release-december-2026"
   ],
   "publishedLaunches": [
     {
