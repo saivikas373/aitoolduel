@@ -546,6 +546,14 @@
       "date": "2026-12-16",
       "action": "news",
       "slug": "claude-4-5-release-december-2026"
+    },
+    {
+      "date": "2026-12-16",
+      "action": "launch-check",
+      "found": 1,
+      "published": [
+        "google-ai-launches-gemini-titanium-frontier-cyber-defense-2026-12-16"
+      ]
     }
   ],
   "publishedComparisons": [
@@ -632,7 +640,8 @@
     "google-ai-nano-banana-3-search-image-creation-2026-12-10",
     "google-nano-banana-3-best-image-model-search-2026-12-10",
     "openai-gpt-6-3-astra-announced-2026-12-13",
-    "claude-4-5-release-december-2026"
+    "claude-4-5-release-december-2026",
+    "google-ai-launches-gemini-titanium-frontier-cyber-defense-2026-12-16"
   ],
   "publishedLaunches": [
     {
@@ -808,6 +817,12 @@
       "modelName": "GPT-6.3 Astra",
       "date": "2026-12-11",
       "slug": "openai-gpt-6-3-astra-announced-2026-12-13"
+    },
+    {
+      "provider": "Google AI",
+      "modelName": "Gemini Titanium",
+      "date": "2026-12-16",
+      "slug": "google-ai-launches-gemini-titanium-frontier-cyber-defense-2026-12-16"
     }
   ]
 }
