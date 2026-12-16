@@ -13,6 +13,73 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "google-ai-launches-gemini-titanium-frontier-cyber-defense-2026-12-16",
+    "title": "Google AI Launches Gemini Titanium for Frontier Cyber Defense",
+    "metaTitle": "Google AI Launches Gemini Titanium 2026 for Cyber Defense",
+    "metaDescription": "Google AI announced Gemini Titanium on December 16 2026 for frontier cyberdefense AI-driven security. The release extends Gemini platform into security domains.",
+    "date": "2026-12-16",
+    "category": "Model Release",
+    "badge": "Breaking",
+    "summary": "Google AI has announced Gemini Titanium, a new model designed to advance frontier cyber defense using AI-driven security and threat protection capabilities. The release marks the latest addition to Google's Gemini family of models, focused on strengthening automated defense mechanisms.",
+    "sections": [
+      {
+        "h2": "Official Announcement",
+        "paragraphs": [
+          "Google AI announced Gemini Titanium on December 16, 2026, introducing a new model designed for frontier cyber defense.",
+          "The announcement was made public through Google's official blog and innovation resources, communicating the model's security focus.",
+          "The release signifies Google AI's expansion of the Gemini platform into dedicated security applications."
+        ]
+      },
+      {
+        "h2": "Cyber Defense Orientation",
+        "paragraphs": [
+          "The primary function of Gemini Titanium is to advance frontier cyber defense through targeted AI deployment.",
+          "Its design incorporates AI-driven security mechanisms intended to bolster threat protection capabilities.",
+          "This focus differentiates the model from general-purpose large language frameworks by prioritizing security outcomes."
+        ]
+      },
+      {
+        "h2": "Security Capabilities",
+        "paragraphs": [
+          "Gemini Titanium applies AI-driven security functions to address cyber defense challenges.",
+          "The model's threat protection capabilities are built to support resilience against evolving digital threats.",
+          "These capabilities represent a concrete application of AI toward critical infrastructure safety."
+        ]
+      },
+      {
+        "h2": "Release Context",
+        "paragraphs": [
+          "The Gemini Titanium model was formally launched by Google AI on 2026-12-16.",
+          "This date establishes the model's entry into the current AI development cycle year.",
+          "The announcement provides an official record of Google AI's continued model iteration strategy."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which organization announced the Gemini Titanium model?",
+        "answer": "Google AI announced the Gemini Titanium model on December 16, 2026."
+      },
+      {
+        "question": "What is the primary design goal of Gemini Titanium?",
+        "answer": "The primary design goal of Gemini Titanium is to advance frontier cyber defense."
+      },
+      {
+        "question": "What security capabilities does Gemini Titanium apply?",
+        "answer": "Gemini Titanium applies AI-driven security and threat protection capabilities."
+      },
+      {
+        "question": "On what date was Gemini Titanium publicly revealed?",
+        "answer": "Gemini Titanium was publicly revealed on 2026-12-16."
+      },
+      {
+        "question": "Where was the official Gemini Titanium announcement published?",
+        "answer": "The official announcement was published on Google's blog under innovation and AI research."
+      }
+    ]
+  },
+
+  {
     "slug": "claude-4-5-release-december-2026",
     "title": "Claude 4.5 Launch: Anthropic's New Flagship Model Is Here",
     "metaTitle": "Claude 4.5 Launch: New Flagship Model Arrives 2026",
