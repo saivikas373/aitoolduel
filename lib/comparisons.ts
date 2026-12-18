@@ -8267,6 +8267,155 @@ export const comparisons: ComparisonData[] = [
       }
     ]
   },
+
+  {
+    "slug": "perplexity-vs-you.com",
+    "metaTitle": "Perplexity vs You.com in 2026: Which AI Search Wins?",
+    "metaDescription": "Compare Perplexity vs You.com in 2026 — pricing, accuracy, speed, features, and use cases. See which AI answer engine fits your research and coding needs.",
+    "canonicalPath": "/compare/perplexity-vs-you.com",
+    "h1": "Perplexity vs You.com (2026): Which AI Answer Engine Is Better?",
+    "verdict": "After extensive hands-on testing, Perplexity AI edges out You.com for most users in 2026. Its superior citation quality, faster answer delivery, Deep Research reports, and polished cross-platform apps make it the strongest pure AI answer engine for research-heavy workflows. You.com remains genuinely compelling for developers, budget-conscious users, and teams who want multi-model chat, built-in image generation, and flexible API access at a lower price — but as a day-to-day answer engine, Perplexity's search quality is the benchmark the rest of the market is chasing.",
+    "verdictWinner": "tool1",
+    "tool1": {
+      "name": "Perplexity AI",
+      "tagline": "The AI answer engine that turns questions into cited, real-time intelligence.",
+      "pricing": "Free tier available; Pro at $20/month ($200/year); Max tier at $100/month; Sonar API priced per request",
+      "freeTier": "Yes — unlimited quick searches, roughly 5 Pro Searches per 4 hours, limited file uploads",
+      "speed": "Very fast — quick answers in 1–5 seconds; Pro Search in 10–30 seconds; Deep Research in 1–5 minutes",
+      "bestFor": "Students, researchers, journalists, and professionals who need fast, cited, real-time answers",
+      "rating": 4.6,
+      "pros": [
+        "Best-in-class inline citations — nearly every claim links to a numbered, verifiable source",
+        "Deep Research mode produces analyst-grade, multi-source reports in minutes",
+        "Focus modes (Academic, News, Reddit, Finance, YouTube) let you steer source quality precisely",
+        "Clean, ad-free, distraction-free interface that is faster than traditional search",
+        "Pro unlocks frontier models like GPT-class and Claude alongside its own Sonar models",
+        "Strong ecosystem: web, iOS, Android, Windows app, browser extension, and the Comet agentic browser",
+        "Spaces and Collections let you organize threads with custom instructions and files"
+      ],
+      "cons": [
+        "Free tier tightly caps Pro Searches and file uploads, pushing users toward the $20/month plan",
+        "Occasional misquotes or subtle citation errors despite guardrails — always verify critical claims",
+        "Legal friction with publishers (including the News Corp lawsuit) creates long-term content risk",
+        "No robust built-in image generation or full productivity suite — it is laser-focused on search",
+        "Best models and experimental features increasingly gated behind the $100/month Max tier"
+      ],
+      "ctaUrl": "https://www.perplexity.ai/pro",
+      "ctaLabel": "Try Perplexity Pro"
+    },
+    "tool2": {
+      "name": "You.com",
+      "tagline": "A multi-model AI assistant combining search, chat, creation, and a developer-friendly API.",
+      "pricing": "Free tier available; Pro at roughly $15–20/month; Team plans around $25/user/month; usage-based developer API",
+      "freeTier": "Yes — limited daily messages and modes with standard models",
+      "speed": "Fast — Smart mode answers in 2–8 seconds; Research and Genius modes take noticeably longer",
+      "bestFor": "Developers, budget-conscious users, and teams wanting multi-model chat plus API access in one subscription",
+      "rating": 4.1,
+      "pros": [
+        "Multi-mode design (Smart, Research, Create, Genius) handles search, writing, and image generation in one place",
+        "Pro tier unlocks frontier models — GPT, Claude, Gemini, and Llama — with easy switching",
+        "Cheaper Pro pricing than Perplexity, making it strong value for individuals and small teams",
+        "Built-in AI image generation and multimodal output without leaving the chat",
+        "Developer-friendly You.com API with usage-based pricing for embedding search and LLMs into your own apps",
+        "Enterprise-grade privacy options and team administration features",
+        "Research mode provides solid, cited answers for factual queries"
+      ],
+      "cons": [
+        "The consumer product has taken a backseat to the developer and enterprise pivot, slowing polish",
+        "Search freshness and citation consistency trail Perplexity slightly",
+        "The mode system can be confusing, and output quality varies meaningfully between modes",
+        "Smaller community, fewer third-party integrations, and less brand recognition",
+        "Free tier is restrictive, and the best models are locked behind Pro",
+        "Mobile and desktop apps feel less refined than Perplexity's cross-platform suite"
+      ],
+      "ctaUrl": "https://you.com/",
+      "ctaLabel": "Get Started with You.com"
+    },
+    "introSections": [
+      {
+        "h2": "Perplexity vs You.com: Two Different Visions of AI Search",
+        "paragraphs": [
+          "Perplexity AI and You.com both launched in 2022 with the same ambitious goal: replace the ten blue links of traditional search with direct, AI-generated answers. Both were founded by serious AI pedigree — Perplexity by former OpenAI researcher Aravind Srinivas, and You.com by former Salesforce chief scientist Richard Socher — and both were early darlings of the AI search movement that Google itself was forced to respond to. On paper, they look like direct competitors. In practice, they have grown into noticeably different products.",
+          "Perplexity has stayed relentlessly focused on being the world's best answer engine. Every feature — Focus modes, Pro Search, Deep Research, Spaces, and the Comet browser — exists to make question-answering faster, more accurate, and better cited. You.com, meanwhile, has broadened into a multi-model AI assistant with distinct modes for search, research, creative writing, and image generation, and has increasingly invested in its developer API and enterprise offerings. That pivot makes You.com more versatile but less singularly excellent at any one thing.",
+          "In this 2026 comparison, we break down pricing, answer accuracy, citations, speed, features, platform support, and developer tools to help you decide which one deserves a spot in your daily workflow. Spoiler: the right pick depends heavily on whether you are primarily a researcher or a builder — though for most people, one tool holds a clear edge."
+        ]
+      }
+    ],
+    "deepDiveSections": [
+      {
+        "h2": "Pricing and Plans: What You Actually Pay in 2026",
+        "paragraphs": [
+          "Perplexity's free tier is generous for casual use — unlimited quick searches with citations — but the real power sits behind Perplexity Pro at $20/month (or $200/year), which unlocks roughly 300+ Pro Searches per day, frontier models, file uploads, and Deep Research. The $100/month Max tier adds priority compute and experimental features, but most users never need it. Perplexity also sells its Sonar API on a per-request basis for developers building search-grounded applications.",
+          "You.com is the cheaper option at nearly every tier. Its Pro plan typically runs $15–20/month and includes access to multiple frontier models — GPT, Claude, Gemini, and Llama — along with higher usage caps and image generation. Team plans sit around $25/user/month, and the usage-based API lets developers pay only for what they consume. If budget is your top constraint, You.com delivers more raw capability per dollar."
+        ]
+      },
+      {
+        "h2": "Answer Quality, Accuracy, and Citations",
+        "paragraphs": [
+          "Perplexity's citation system is the industry benchmark. Nearly every sentence carries a numbered inline citation, sources are surfaced in a dedicated panel, and Focus modes let you restrict the search domain to academic papers, news outlets, Reddit discussions, or financial filings. Pro Search uses multi-step reasoning to verify claims across sources, and Deep Research produces structured, analyst-style reports with dozens of citations. It is not infallible — misquotes and thin sourcing occasionally slip through — but no mainstream tool makes verification easier.",
+          "You.com's answer quality is mode-dependent. Smart mode is quick and competent for factual lookups; Research mode adds solid citations and deeper synthesis; Genius mode applies more reasoning steps for complex problems. The problem is consistency — switching between modes changes the personality and reliability of the answers, and citations appear less consistently than on Perplexity. For students, journalists, and analysts, Perplexity's citations are easier to trust, audit, and drop directly into work."
+        ]
+      },
+      {
+        "h2": "Speed, User Experience, and Platform Support",
+        "paragraphs": [
+          "Both tools are fast, but Perplexity feels faster where it counts. Quick searches return cited answers in one to five seconds, and even Pro Search rarely exceeds 30 seconds. The interface is minimal and ad-free, and Perplexity has invested heavily in platforms: polished iOS and Android apps, a Windows app, a browser extension, and Comet, an agentic AI browser that extends Perplexity's answering engine across the whole web.",
+          "You.com's Smart mode is similarly snappy at two to eight seconds, but Research and Genius modes can stretch considerably. The web app is clean, though the consumer experience has clearly taken a backseat to the developer and enterprise business — mobile apps feel less refined, and updates to the consumer surface have slowed compared to Perplexity's rapid cadence. If you live in your browser and on your phone, Perplexity is the more seamless daily companion."
+        ]
+      },
+      {
+        "h2": "Features, Integrations, and Developer Tools",
+        "paragraphs": [
+          "Perplexity's feature set is deep and search-obsessed: Focus modes, Spaces and Collections for organizing research with custom instructions, file upload and analysis, Deep Research, image generation via Playgrounds, and the Sonar API — one of the most popular choices for developers building RAG and search-grounded AI applications. The Labs suite and Comet browser signal ambitions well beyond a chatbot.",
+          "You.com counters with breadth. Its multi-mode design (Smart, Research, Create, Genius) covers search, homework, coding help, and creative writing, plus built-in image generation. Its standout asset is the You.com API, which offers usage-based access to web search and multiple frontier models — an attractive option for startups that want flexible model choice without multiple vendor contracts. For builders and teams, that flexibility is You.com's strongest selling point.",
+          "The deciding factor is focus. Perplexity's features all sharpen its core promise of better answers; You.com's features spread across a wider assistant surface. Researchers benefit from the former; developers and generalists may prefer the latter."
+        ]
+      }
+    ],
+    "pickTool1": {
+      "heading": "Why You Should Pick Perplexity AI",
+      "reasons": [
+        "Best-in-class citations — nearly every claim links to a verifiable numbered source, ideal for academic, legal, and journalistic work",
+        "Deep Research mode turns hours of manual investigation into a cited, analyst-grade report in minutes",
+        "Focus modes let you control source quality precisely — restrict queries to academic papers, news outlets, or finance filings",
+        "Faster, cleaner, ad-free experience across web, mobile apps, desktop, browser extension, and the Comet agentic browser",
+        "Consistent product momentum — Spaces, Collections, Labs, and Sonar keep adding real value for research workflows"
+      ]
+    },
+    "pickTool2": {
+      "heading": "Why You Should Pick You.com",
+      "reasons": [
+        "Better value — Pro costs less than Perplexity Pro while unlocking GPT, Claude, Gemini, and Llama in one subscription",
+        "Multi-mode design (Smart, Research, Create, Genius) handles search, writing, coding help, and image generation in a single app",
+        "Developer-friendly usage-based API makes it easy and economical to embed web search and multiple LLMs into your own products",
+        "Enterprise-grade privacy options and team plans make organizational adoption smoother",
+        "Model switching lets you compare frontier AI outputs side by side without paying for multiple subscriptions"
+      ]
+    },
+    "recommendationSummary": "Most users in 2026 should choose Perplexity — it is the more accurate, better-cited, and more polished AI answer engine, and its Deep Research and Focus modes are unmatched for serious research. Pick You.com instead if you are a developer or budget-conscious team that wants multi-model access, image generation, and API flexibility at a lower price. Power users who live in research workflows may even run both: Perplexity for answers, You.com for its flexible API and creative modes.",
+    "faqs": [
+      {
+        "question": "Is Perplexity AI better than You.com for research?",
+        "answer": "For pure research, yes — most users will find Perplexity better in 2026. Its inline citations, Focus modes, and Deep Research mode consistently deliver more verifiable and better-organized answers. You.com's Research mode is capable, but Perplexity's search infrastructure, freshness, and citation rigor hold a noticeable edge."
+      },
+      {
+        "question": "Is You.com free to use?",
+        "answer": "Yes. You.com offers a free tier with limited daily messages and standard models. You.com Pro (roughly $15–20/month) unlocks frontier models like GPT, Claude, and Gemini, higher usage caps, and advanced modes like Genius, along with image generation."
+      },
+      {
+        "question": "Which is cheaper in 2026: Perplexity or You.com?",
+        "answer": "You.com is generally cheaper at the Pro level, while both tools have free tiers. Perplexity Pro costs $20/month ($200/year) with a $100/month Max tier, whereas You.com Pro typically comes in lower and offers a usage-based API that can be more economical for developers building applications."
+      },
+      {
+        "question": "Do both tools cite their sources?",
+        "answer": "Yes, but they differ in execution. Perplexity provides numbered inline citations on nearly every sentence plus a dedicated source panel by default. You.com shows citations most reliably in Research mode, while Smart and Genius modes cite less consistently — making Perplexity the safer choice when auditability matters."
+      },
+      {
+        "question": "Can developers build with Perplexity or You.com?",
+        "answer": "Both offer APIs. Perplexity's Sonar API is search-grounded, mature, and popular for RAG-style applications, priced per request. You.com's API is usage-based and shines in flexible model selection across GPT, Claude, Gemini, and Llama. Choose Sonar for search quality; choose You.com for multi-model flexibility and pricing."
+      }
+    ]
+  },
 ];
 
 export function getComparison(slug: string): ComparisonData | undefined {
