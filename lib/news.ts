@@ -13,6 +13,81 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "embeddinggemma-biomedical-embedding-model-2026-12-18",
+    "title": "Google Launches EmbeddingGemma for Biomedical Health Data",
+    "metaTitle": "EmbeddingGemma: Google's 2026 Biomedical AI Embedding Model",
+    "metaDescription": "Google AI launches EmbeddingGemma, a biomedical embedding model to improve how health data is represented and queried. Details on the 2026 release.",
+    "date": "2026-12-17",
+    "category": "Model Release",
+    "badge": "Breaking",
+    "summary": "Google AI has announced EmbeddingGemma, a new embedding model built specifically for biomedical use cases. The model aims to improve how health data is represented and queried. Google shared details on the launch via its official blog on December 17, 2026.",
+    "sections": [
+      {
+        "h2": "What Is EmbeddingGemma?",
+        "paragraphs": [
+          "Google AI introduced EmbeddingGemma as a new embedding model built specifically for biomedical use cases. The announcement was made on December 17, 2026, through Google's official health and AI blog.",
+          "Embedding models transform inputs such as text into numerical vectors that capture semantic meaning. EmbeddingGemma applies this approach to biomedical information, with the goal of supporting downstream representation and retrieval tasks.",
+          "Google described the model's aim as improving how health data is represented and queried. This indicates a focus on making biomedical content more usable for search and analysis within health-oriented datasets."
+        ]
+      },
+      {
+        "h2": "Intended Biomedical Applications",
+        "paragraphs": [
+          "The model is targeted at biomedical use cases, placing it among Google's health-focused AI initiatives. Its domain orientation sets it apart from general-purpose embedding models trained on broader web content.",
+          "Biomedical text often includes specialized terminology and structures that differ from everyday language. EmbeddingGemma is intended to handle this kind of health data more effectively for representation purposes.",
+          "Potential workflows include indexing medical literature, organizing research documents, or supporting semantic queries across health datasets. Google did not publish specific benchmarks or deployment examples in the announcement."
+        ]
+      },
+      {
+        "h2": "Representation and Querying in Health Data",
+        "paragraphs": [
+          "According to Google, EmbeddingGemma seeks to improve how health data is represented. This means encoding biomedical concepts or documents into embeddings that reflect their underlying relationships.",
+          "The announcement also emphasized querying, suggesting the model is designed to help retrieve relevant health information from large collections. Strong embeddings can power semantic search rather than relying only on exact keyword matches.",
+          "Better representation and querying could assist researchers and clinicians in locating relevant information more efficiently within biomedical corpora. Google did not provide performance metrics or comparative results."
+        ]
+      },
+      {
+        "h2": "Availability and Context",
+        "paragraphs": [
+          "Google shared details about EmbeddingGemma on its official blog under innovation and AI technology for health. The announcement did not include pricing, licensing terms, or a public release timeline beyond the initial reveal.",
+          "EmbeddingGemma enters a landscape where Google AI continues to release specialized models for vertical domains. The company positioned the model as relevant to health data without comparing it directly to prior embedding releases.",
+          "Developers and health organizations interested in the model can refer to Google's announcement post for further updates. Technical specifications and integration options were not detailed in the published summary."
+        ]
+      },
+      {
+        "h2": "What This Means for Biomedical AI",
+        "paragraphs": [
+          "The launch signals continued investment by Google AI in domain-specific models for healthcare and biomedical research. Embedding models are often foundational components of larger AI systems in these fields.",
+          "Health data requires careful handling due to its sensitivity and regulatory context. EmbeddingGemma's focus on biomedical use cases reflects this specialized environment.",
+          "Google has not disclosed pricing, detailed benchmarks, or feature comparisons beyond the initial announcement. Further information may emerge as developers begin to explore the model."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is EmbeddingGemma?",
+        "answer": "EmbeddingGemma is a new embedding model introduced by Google AI, built for biomedical use cases to improve how health data is represented and queried."
+      },
+      {
+        "question": "Who announced EmbeddingGemma?",
+        "answer": "Google AI announced the model on December 17, 2026, via its official blog."
+      },
+      {
+        "question": "What is EmbeddingGemma designed for?",
+        "answer": "It is designed for biomedical applications, particularly representing and querying health data."
+      },
+      {
+        "question": "When was EmbeddingGemma announced?",
+        "answer": "Google announced EmbeddingGemma on December 17, 2026."
+      },
+      {
+        "question": "Where can I read more about EmbeddingGemma?",
+        "answer": "Google published details on its official blog at blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/."
+      }
+    ]
+  },
+
+  {
     "slug": "google-ai-launches-gemini-titanium-frontier-cyber-defense-2026-12-16",
     "title": "Google AI Launches Gemini Titanium for Frontier Cyber Defense",
     "metaTitle": "Google AI Launches Gemini Titanium 2026 for Cyber Defense",
