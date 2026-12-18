@@ -562,6 +562,11 @@
       "published": [
         "embeddinggemma-biomedical-embedding-model-2026-12-18"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "action": "comparison",
+      "slug": "perplexity-vs-you.com"
     }
   ],
   "publishedComparisons": [
@@ -601,7 +606,8 @@
     "zapier ai vs make ai",
     "claude vs llama 3",
     "gpt-4o vs gemini 1.5 pro",
-    "cursor vs windsurf"
+    "cursor vs windsurf",
+    "perplexity vs you.com"
   ],
   "publishedNews": [
     "ai-tools-weekly-roundup-june-29-2026",
