@@ -13,6 +13,81 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "openai-voyager-next-generation-ai-model-2026-12-21",
+    "title": "OpenAI Unveils Voyager, Its Next-Generation AI Model",
+    "metaTitle": "OpenAI Voyager Launch 2026: Next-Generation AI Model",
+    "metaDescription": "OpenAI introduced Voyager, presenting it as the next generation of its AI offerings. The announcement arrived on December 21, 2026, via OpenAI's website.",
+    "date": "2026-12-21",
+    "category": "Model Release",
+    "badge": "Breaking",
+    "summary": "OpenAI has introduced a new artificial intelligence model named Voyager. The company is presenting Voyager as the next generation of its AI offerings. Details were shared by OpenAI on December 21, 2026.",
+    "sections": [
+      {
+        "h2": "OpenAI Announces Voyager",
+        "paragraphs": [
+          "On December 21, 2026, OpenAI introduced a new artificial intelligence model called Voyager.",
+          "The company described the release as the next generation of its AI offerings.",
+          "The announcement was published on OpenAI's official website under the Voyager index page."
+        ]
+      },
+      {
+        "h2": "Positioning as a Next-Generation Model",
+        "paragraphs": [
+          "OpenAI framed Voyager as a successor step within its portfolio of AI models.",
+          "The announcement positioned it alongside the provider's prior AI offerings without specifying technical details.",
+          "No benchmark results or performance comparisons were included in the disclosed facts."
+        ]
+      },
+      {
+        "h2": "Where to Find the Official Details",
+        "paragraphs": [
+          "OpenAI shared the news through its own blog and model index.",
+          "Interested readers can access the announcement at https://openai.com/index/voyager.",
+          "The provider did not release pricing or usage terms in the summary provided."
+        ]
+      },
+      {
+        "h2": "Context Within OpenAI's Model Line",
+        "paragraphs": [
+          "Voyager joins OpenAI's existing set of AI offerings as a next-generation addition.",
+          "It follows the provider's history of periodically introducing new foundation models.",
+          "The launch date places the reveal at the end of December 2026."
+        ]
+      },
+      {
+        "h2": "What Has Not Been Disclosed",
+        "paragraphs": [
+          "Specific features of Voyager were not detailed in the announcement summary.",
+          "Pricing information remains unavailable based on the facts provided.",
+          "Further information may come directly from OpenAI in future updates."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is OpenAI Voyager?",
+        "answer": "Voyager is a new AI model introduced by OpenAI and presented as the next generation of its AI offerings."
+      },
+      {
+        "question": "When was Voyager announced?",
+        "answer": "OpenAI announced Voyager on December 21, 2026."
+      },
+      {
+        "question": "Who created Voyager?",
+        "answer": "Voyager was created by OpenAI."
+      },
+      {
+        "question": "Where is the official announcement?",
+        "answer": "The official announcement is available at https://openai.com/index/voyager."
+      },
+      {
+        "question": "Is pricing available for Voyager?",
+        "answer": "No pricing details were included in the facts provided about the model's launch."
+      }
+    ]
+  },
+
+  {
     "slug": "embeddinggemma-biomedical-embedding-model-2026-12-18",
     "title": "Google Launches EmbeddingGemma for Biomedical Health Data",
     "metaTitle": "EmbeddingGemma: Google's 2026 Biomedical AI Embedding Model",
