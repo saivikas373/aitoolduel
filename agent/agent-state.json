@@ -589,6 +589,14 @@
         "openai-gpt-6-2-cyber-daybreak-release-2026-12-22",
         "openai-gpt-live-1-2-2026-12-18"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "action": "launch-check",
+      "found": 1,
+      "published": [
+        "openai-launches-gpt-ada-for-physics-breakthroughs"
+      ]
     }
   ],
   "publishedComparisons": [
@@ -682,7 +690,8 @@
     "embeddinggemma-biomedical-embedding-model-2026-12-18",
     "openai-voyager-next-generation-ai-model-2026-12-21",
     "openai-gpt-6-2-cyber-daybreak-release-2026-12-22",
-    "openai-gpt-live-1-2-2026-12-18"
+    "openai-gpt-live-1-2-2026-12-18",
+    "openai-launches-gpt-ada-for-physics-breakthroughs"
   ],
   "publishedLaunches": [
     {
@@ -888,6 +897,12 @@
       "modelName": "GPT-Live-1.2",
       "date": "2026-12-18",
       "slug": "openai-gpt-live-1-2-2026-12-18"
+    },
+    {
+      "provider": "OpenAI",
+      "modelName": "GPT-Ada",
+      "date": "2026-12-21",
+      "slug": "openai-launches-gpt-ada-for-physics-breakthroughs"
     }
   ]
 }
