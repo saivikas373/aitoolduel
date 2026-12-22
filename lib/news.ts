@@ -13,6 +13,81 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "openai-gpt-live-1-2-2026-12-18",
+    "title": "OpenAI Announces GPT-Live-1.2 with Full-Duplex Video",
+    "metaTitle": "OpenAI GPT-Live-1.2 Launch | 2026",
+    "metaDescription": "OpenAI launched GPT-Live-1.2 on December 18, 2026, adding full-duplex video capability to its generative AI suite. The update enables two-way video processing.",
+    "date": "2026-12-18",
+    "category": "Model Release",
+    "badge": "Breaking",
+    "summary": "On December 18, 2026, OpenAI announced GPT-Live-1.2, the latest iteration of its GPT-Live model. The new release adds full-duplex video capability, marking a step forward in real-time multimodal AI.",
+    "sections": [
+      {
+        "h2": "Announcement Launch",
+        "paragraphs": [
+          "OpenAI announced GPT-Live-1.2 on December 18, 2026.",
+          "The announcement was made via OpenAI's official channels.",
+          "GPT-Live-1.2 is presented as the latest version of the GPT-Live model."
+        ]
+      },
+      {
+        "h2": "Full-Duplex Video Capability",
+        "paragraphs": [
+          "GPT-Live-1.2 features full-duplex video capability, enabling simultaneous two-way video transmission and processing.",
+          "This capability represents an expansion beyond the text and audio features of previous GPT-Live releases.",
+          "The model supports real-time audiovisual interaction without sequential frame processing."
+        ]
+      },
+      {
+        "h2": "Model Comparison",
+        "paragraphs": [
+          "GPT-Live-1.2 succeeds the original GPT-Live model as the second generation in the series.",
+          "The update adds video as a supported modality to the model's real-time capabilities.",
+          "OpenAI has not released benchmark scores or performance metrics for GPT-Live-1.2 alongside the announcement."
+        ]
+      },
+      {
+        "h2": "Developer and Ecosystem Context",
+        "paragraphs": [
+          "Developers can access GPT-Live-1.2 through OpenAI's API.",
+          "The full-duplex video feature is intended for applications requiring live video interaction.",
+          "No changes to pricing tiers were announced at the time of the GPT-Live-1.2 launch."
+        ]
+      },
+      {
+        "h2": "Release Timeline",
+        "paragraphs": [
+          "The GPT-Live-1.2 announcement occurred on December 18, 2026, four days prior to December 22, 2026.",
+          "The timing aligns with a period of heightened activity in generative AI model releases.",
+          "Industry observers are monitoring the rollout as an indicator of progress in multimodal real-time AI."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "When was GPT-Live-1.2 announced?",
+        "answer": "OpenAI announced GPT-Live-1.2 on December 18, 2026."
+      },
+      {
+        "question": "What new capability does GPT-Live-1.2 introduce?",
+        "answer": "GPT-Live-1.2 introduces full-duplex video capability, enabling simultaneous two-way video transmission and processing."
+      },
+      {
+        "question": "How does GPT-Live-1.2 relate to the original GPT-Live model?",
+        "answer": "GPT-Live-1.2 succeeds the original GPT-Live model as the second generation in the series."
+      },
+      {
+        "question": "Has OpenAI announced any pricing changes for GPT-Live-1.2?",
+        "answer": "OpenAI has not announced any pricing changes at the time of the GPT-Live-1.2 launch."
+      },
+      {
+        "question": "Where can developers access GPT-Live-1.2?",
+        "answer": "Developers can access GPT-Live-1.2 through OpenAI's API."
+      }
+    ]
+  },
+
+  {
     "slug": "openai-gpt-6-2-cyber-daybreak-release-2026-12-22",
     "title": "OpenAI Launches GPT-6.2 Cyber in Daybreak Release",
     "metaTitle": "OpenAI GPT-6.2 Cyber Launches in 2026 Daybreak Release",
