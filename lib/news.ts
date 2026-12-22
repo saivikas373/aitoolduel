@@ -13,6 +13,81 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "openai-gpt-6-2-cyber-daybreak-release-2026-12-22",
+    "title": "OpenAI Launches GPT-6.2 Cyber in Daybreak Release",
+    "metaTitle": "OpenAI GPT-6.2 Cyber Launches in 2026 Daybreak Release",
+    "metaDescription": "OpenAI has introduced GPT-6.2 Cyber, a new version of its GPT-6 series, as part of the Daybreak release announced December 21, 2026 for developers.",
+    "date": "2026-12-21",
+    "category": "Model Release",
+    "badge": "Breaking",
+    "summary": "OpenAI has unveiled GPT-6.2 Cyber, a new iteration in its GPT-6 model series. The model was announced December 21, 2026, as part of the company's Daybreak release. It represents the latest versioned update from the provider.",
+    "sections": [
+      {
+        "h2": "Official Announcement",
+        "paragraphs": [
+          "OpenAI announced the GPT-6.2 Cyber model on December 21, 2026.",
+          "The introduction marks a new version within the provider's GPT-6 series.",
+          "The launch was positioned as part of OpenAI's Daybreak release."
+        ]
+      },
+      {
+        "h2": "Model Lineage and Series",
+        "paragraphs": [
+          "GPT-6.2 Cyber belongs to OpenAI's GPT-6 family of models.",
+          "As a point release, it follows earlier entries in the same numbered series.",
+          "OpenAI has continued its pattern of issuing versioned updates under established model names."
+        ]
+      },
+      {
+        "h2": "Source and Publication",
+        "paragraphs": [
+          "OpenAI shared the news through its official announcement channel.",
+          "The post is titled Introducing GPT-6.2 Cyber on the company's website.",
+          "Readers can review the full statement at openai.com/index/introducing-gpt-6-2-cyber."
+        ]
+      },
+      {
+        "h2": "What Is Known So Far",
+        "paragraphs": [
+          "The confirmed details are limited to the model name, provider, announcement date, and release grouping.",
+          "It is a new version of the GPT-6 series released under Daybreak.",
+          "No pricing, performance benchmarks, or specific capabilities were included in the announced facts."
+        ]
+      },
+      {
+        "h2": "Industry Timing",
+        "paragraphs": [
+          "The announcement arrived late in the 2026 calendar year.",
+          "It adds to OpenAI's sequence of model updates within the GPT-6 lineage.",
+          "Further details may follow from OpenAI as the Daybreak release progresses."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is GPT-6.2 Cyber?",
+        "answer": "GPT-6.2 Cyber is a new version of OpenAI's GPT-6 series of AI models."
+      },
+      {
+        "question": "When was GPT-6.2 Cyber announced?",
+        "answer": "OpenAI announced the model on December 21, 2026."
+      },
+      {
+        "question": "Which release includes GPT-6.2 Cyber?",
+        "answer": "The model is part of OpenAI's Daybreak release."
+      },
+      {
+        "question": "Who developed GPT-6.2 Cyber?",
+        "answer": "The model was developed by OpenAI."
+      },
+      {
+        "question": "Where can I read the official announcement?",
+        "answer": "The announcement is available at openai.com/index/introducing-gpt-6-2-cyber."
+      }
+    ]
+  },
+
+  {
     "slug": "openai-voyager-next-generation-ai-model-2026-12-21",
     "title": "OpenAI Unveils Voyager, Its Next-Generation AI Model",
     "metaTitle": "OpenAI Voyager Launch 2026: Next-Generation AI Model",
