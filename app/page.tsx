@@ -443,7 +443,7 @@ export default function HomePage() {
               <HoverLift className="h-full">
                 <div className="card p-6 h-full">
                   <div className="text-sm font-semibold text-primary mb-2">Best for Coding</div>
-                  <div className="text-2xl font-bold text-ink mb-1">Cursor</div>
+                  <div className="text-2xl font-bold text-ink mb-1">Cursor (Grok Build)</div>
                   <p className="text-sm text-ink-muted-48">Agent mode can plan and execute multi-file changes — a step above Copilot for power users.</p>
                   <Link href="/compare/github-copilot-vs-cursor" className="mt-3 inline-block text-primary font-semibold text-sm hover:underline">
                     See full comparison →

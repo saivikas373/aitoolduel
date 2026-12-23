@@ -66,7 +66,7 @@ export const tools: AiTool[] = [
   },
   {
     slug: "cursor",
-    name: "Cursor",
+    name: "Cursor (now Grok Build)",
     tagline: "AI-first code editor with agent mode for multi-file development.",
     category: "Coding",
     rating: 4.7,

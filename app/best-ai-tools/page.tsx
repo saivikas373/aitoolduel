@@ -85,9 +85,9 @@ const sections: CategorySection[] = [
     tools: [
       {
         rank: 1,
-        name: "Cursor",
+        name: "Cursor (now Grok Build)",
         badge: "Best for AI-Native Dev",
-        why: "Cursor's Agent mode can autonomously plan and execute multi-file code changes — describe a feature, and Cursor writes it across every relevant file and presents you a diff to review. For developers doing serious feature work, this is a step-change in productivity. Built on VS Code, so all your extensions transfer instantly.",
+        why: "Cursor was renamed Grok Build in November 2026. It is a full code editor with AI built in: describe a feature, and its agent can plan the work, change several files, and show you the edits to review. It has a free plan, and paid plans for new customers start at $8/month.",
         url: "https://cursor.sh",
         ctaLabel: "Try Cursor Free",
         comparison: { href: "/compare/cursor-vs-github-copilot", label: "Cursor vs Copilot" },
