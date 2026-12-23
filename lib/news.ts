@@ -1960,67 +1960,75 @@ export const newsArticles: NewsArticle[] = [
 
   {
     "slug": "lfm-3.0-launch-2026-industry-news",
-    "title": "LFM 3.0 Released Oct 2026 | Liquid AI Breakthrough",
-    "metaTitle": "LFM 3.0 Released Oct 2026 | Liquid AI Breakthrough",
-    "metaDescription": "Liquid AI unveils LFM 3.0: stronger reasoning, multimodal support, and efficiency. New benchmarks lead in coding, math, language.",
-    "date": "2026-10-12",
-    "category": "Industry News",
-    "badge": "Hot",
-    "summary": "Liquid AI unveils LFM 3.0, a major upgrade with stronger reasoning, multimodal support, and efficiency gains. It sets new benchmarks across coding, math, and language tasks.",
+    "title": "LFM3: Liquid AI Releases Six Small Open-Weight Models",
+    "metaTitle": "LFM3 (LFM 3.0) by Liquid AI: Models, Release Date, License",
+    "metaDescription": "LFM3 is Liquid AI's family of six small AI models, released October 27, 2026. See what each model does, how much memory it needs and who can use it free.",
+    "date": "2026-10-27",
+    "category": "Model Release",
+    "badge": "New Model",
+    "summary": "Liquid AI released LFM3, often written as LFM 3.0, on October 27, 2026. It is a family of six small open-weight models for text, images, speech and decision tasks, designed to run on phones, laptops and other local devices.",
     "sections": [
       {
-        "h2": "Model Architecture Innovations",
+        "h2": "What Is LFM3?",
         "paragraphs": [
-          "LFM 3.0 introduces a hybrid architecture combining gated short convolutions with grouped-query attention, optimized for fast inference on edge devices. This design reduces memory footprint by 40% compared to previous generations while maintaining competitive accuracy.",
-          "The new model family supports 24 billion parameters across multiple sizes, from small on-device variants to large mixture-of-experts configurations. Training data now includes 100+ languages with enhanced factual grounding techniques.",
-          "Key differentiators include native support for vision and audio modalities through unified transformer blocks, enabling seamless cross-modal reasoning without additional fine-tuning."
+          "LFM3 is the newest model family from Liquid AI, the company behind LFM2 and LFM2.5. LFM stands for Liquid Foundation Model. Some people search for it as LFM 3.0, but Liquid AI's own name is LFM3.",
+          "The aim is not to beat the largest chatbots. These are small models of around 2 billion parameters, built to run quickly on devices you control and to be fine-tuned for a specific job.",
+          "All six models grow from the same 1.7-billion-parameter base model. Liquid AI says the base was trained on 22 trillion tokens."
         ]
       },
       {
-        "h2": "Performance Benchmarks",
+        "h2": "The Six LFM3 Models",
         "paragraphs": [
-          "On standard evaluations, LFM 3.0 achieves state-of-the-art results on MMLU, GSM8K, and HumanEval, outperforming comparable models by 6-9%. The reasoning benchmark shows particular strength in multi-step mathematical proofs.",
-          "Benchmark scores remain consistent across hardware ranging from mobile GPUs to server-class accelerators, confirming the model's broad deployment flexibility. Energy consumption during inference drops significantly due to the convolution-heavy design.",
-          "Real-world testing reveals faster response times—up to 35% lower latency than previous LFM versions—making it ideal for real-time applications such as autonomous driving and interactive robotics."
+          "LFM3-1.7B handles text and is the one Liquid AI suggests for text tasks and agents. LFM3-VL-2B understands images and video. LFM3-Audio-2B works with speech, and Liquid AI says its speech features cover 18 languages. LFM3-Omni-2B combines text, images and audio in one model.",
+          "The other two, d1-2B and d1-Omni-2B, are decision models. Instead of writing a paragraph, they return a structured answer that software can use directly.",
+          "On December 21, 2026, Liquid AI also released two small helper models, called DFlash2 drafters, that are meant to speed up LFM3-1.7B and LFM3-VL-2B."
         ]
       },
       {
-        "h2": "Industry Impact and Partnerships",
+        "h2": "Can It Run on a Phone or Laptop?",
         "paragraphs": [
-          "Major technology partners including AMD, Qualcomm, and Mercedes-Benz have announced integration plans for LFM 3.0 within their product ecosystems. These collaborations signal strong enterprise interest in on-device intelligence.",
-          "Open-source releases continue with permissive licensing for research communities, accelerating innovation in private and regulated environments. The model weights are available via Hugging Face and direct download portals.",
-          "Competitive analysis indicates LFM 3.0 narrows the gap between proprietary giants and open alternatives, offering comparable capability at a fraction of the cost per token."
+          "That is the main idea. According to Liquid AI's post on Hugging Face, the text model fits in about 1 GB of memory when compressed to 4-bit precision.",
+          "The text model accepts up to 256,000 tokens of context, which is a lot for its size. Very long inputs still need more memory and take longer to process.",
+          "LFM3 works with common tools for running models locally, including llama.cpp, MLX and vLLM, on hardware from Apple, AMD, NVIDIA and Qualcomm."
         ]
       },
       {
-        "h2": "Future Roadmap",
+        "h2": "How Good Is It?",
         "paragraphs": [
-          "Liquid AI plans to expand the LFM lineup with specialized variants for scientific computing and code generation next quarter. Research focuses on further reducing power consumption for edge deployments.",
-          "The company will host a series of developer workshops starting November 2026 to showcase advanced use cases like personalized tutoring and intelligent assistants.",
-          "Long-term goals include integrating LFM 3.0 into global infrastructure projects, emphasizing privacy-preserving processing and low-latency responses."
+          "Liquid AI reports strong results for LFM3 against other models of a similar size, especially at following instructions, calling tools and understanding images. These are the company's own figures, so wait for independent tests before you treat them as settled.",
+          "Keep the size in mind. A 2B model won't match a large cloud model on hard reasoning, long writing or broad knowledge. It makes more sense for focused jobs such as sorting messages, voice commands, reading images or controlling an app.",
+          "The best test is your own task. Try the base version first, then decide whether fine-tuning is worth the effort."
+        ]
+      },
+      {
+        "h2": "License: Free for Some, Not for All",
+        "paragraphs": [
+          "LFM3 is open-weight, which means you can download the models. It isn't open source in the usual sense. Liquid AI's license allows commercial use only for companies with less than $10 million in annual revenue.",
+          "Larger companies need a separate commercial license from Liquid AI. The license guide says research and testing are allowed, and qualified nonprofits have an exemption for non-commercial and research use.",
+          "Read the license on the model page before you ship a product, especially if you are building something for a larger client."
         ]
       }
     ],
     "faqs": [
       {
-        "question": "What are the key architectural changes in LFM 3.0?",
-        "answer": "LFM 3.0 replaces most self-attention layers with gated short convolutions, retaining only a minority of grouped-query attention heads. This hybrid approach improves speed and memory efficiency on edge hardware while preserving reasoning quality."
+        "question": "When was LFM3 released?",
+        "answer": "Liquid AI released LFM3 on October 27, 2026."
       },
       {
-        "question": "How does LFM 3.0 compare to other recent models like GPT-5?",
-        "answer": "While GPT-5 offers broader cloud-scale capabilities, LFM 3.0 excels in on-device performance, energy efficiency, and multilingual fluency. Both families compete in similar domains but target different deployment priorities."
+        "question": "Is LFM 3.0 the same as LFM3?",
+        "answer": "Yes. Liquid AI calls the family LFM3, and LFM 3.0 is a common way people write it."
       },
       {
-        "question": "Is LFM 3.0 open source?",
-        "answer": "Yes, the full model weights are released under a permissive license allowing commercial use. Additional components like training scripts and evaluation suites are also openly available."
+        "question": "Is LFM3 free?",
+        "answer": "You can download it for free. Commercial use is free only for companies with under $10 million in annual revenue. Larger companies need a paid license from Liquid AI."
       },
       {
-        "question": "Which hardware platforms can run LFM 3.0 efficiently?",
-        "answer": "LFM 3.0 runs optimally on ARM-based mobile chips, NVIDIA Jetson modules, and AMD Ryzen AI processors. Benchmarks show consistent performance across these platforms, making it suitable for consumer electronics and automotive systems."
+        "question": "Where can I download LFM3?",
+        "answer": "The models are on Liquid AI's Hugging Face page. You can also try them in Liquid AI's own Playground."
       },
       {
-        "question": "When can developers expect access to the new model?",
-        "answer": "Developers gained early access through API keys distributed on October 10, 2026. Full public availability follows on October 15, 2026, coinciding with the launch event."
+        "question": "Does LFM3 replace ChatGPT?",
+        "answer": "No. LFM3 models are small and made for running on your own devices. ChatGPT uses much larger cloud models and is better for general questions."
       }
     ]
   },

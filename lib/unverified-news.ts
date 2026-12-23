@@ -9,7 +9,6 @@ export const unverifiedNews = new Set([
   "openai-gpt5-release-october-2026",
   "google-gemini-3-ultra-release-2026-10-19",
   "nexus-9-release-october-2026",
-  "lfm-3.0-launch-2026-industry-news",
   "gpt-5-release-september-2026",
   "gpt-5-1-openai-update-september-2026",
   "claude-4-release-september-2026",
