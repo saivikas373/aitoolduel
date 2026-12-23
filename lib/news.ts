@@ -13,6 +13,73 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    "slug": "anthropic-claude-4-opus-december-2026",
+    "title": "Anthropic Unveils Claude 4 Opus With 1.8M Context Window",
+    "metaTitle": "Claude 4 Opus Release December 2026: Full Details",
+    "metaDescription": "Anthropic launches Claude 4 Opus on Dec 19, 2026, featuring a 1.8M token context window and new API pricing. Read our full breakdown with safety updates.",
+    "date": "2026-12-23",
+    "category": "Industry News",
+    "badge": "Hot",
+    "summary": "Anthropic has released Claude 4 Opus, its most capable model to date, on December 19, 2026. The update brings a 1.8 million token context window, major coding gains, and a new Constitutional Reasoning safety layer. It is now available via API, Amazon Bedrock, and Google Cloud Vertex AI.",
+    "sections": [
+      {
+        "h2": "Claude 4 Opus Launch and Key Specifications",
+        "paragraphs": [
+          "Anthropic officially released Claude 4 Opus on December 19, 2026, marking the company's most significant model update since Claude 3. The new flagship is available through the Anthropic API, Amazon Bedrock, and Google Cloud Vertex AI, with general availability beginning today for paid users.",
+          "Claude 4 Opus ships with a 1.8 million token context window, nearly doubling the previous generation's 1M limit. Anthropic says the model can now process entire codebases, lengthy legal documents, and multi-hour video transcripts in a single prompt without chunking.",
+          "The release also introduces native image and audio understanding across all tiers, alongside a new \"deep research\" mode that autonomously browses the web and synthesizes citations. Early enterprise partners include Moderna and Goldman Sachs, who began pilot access in November."
+        ]
+      },
+      {
+        "h2": "Performance Benchmarks and Coding Gains",
+        "paragraphs": [
+          "On internal coding benchmarks, Claude 4 Opus scored 72.3% on SWE-bench Verified, a 12-point jump over Claude 3.5 Sonnet. Anthropic attributes the gain to an expanded reinforcement learning from human feedback (RLHF) pipeline focused on software engineering tasks.",
+          "The model also shows a 19% improvement on graduate-level math and science questions (GPQA Diamond) and a 24% reduction in hallucination rates on factual retrieval tasks compared to its predecessor.",
+          "Developers testing the API this week report faster instruction following and better multi-step tool use, particularly when chaining database queries with external search. Anthropic says average latency for 128K-token outputs dropped by roughly 30%."
+        ]
+      },
+      {
+        "h2": "Constitutional Reasoning and Safety Updates",
+        "paragraphs": [
+          "A headline feature is \"Constitutional Reasoning,\" an upgraded safety architecture that lets the model self-critique outputs against a dynamic set of principles before responding. Anthropic claims this reduces jailbreak success rates by more than half in internal red-team tests.",
+          "The system now includes configurable refusal thresholds, allowing enterprise customers to tune sensitivity for regulated industries like healthcare and finance. Audit logs for every reasoning trace are available through the compliance dashboard.",
+          "Critics note that the expanded context window could enable new privacy risks if users paste sensitive data indiscriminately. Anthropic responded by launching automatic PII redaction at the API layer, enabled by default for all enterprise contracts."
+        ]
+      },
+      {
+        "h2": "API Pricing, Availability, and Enterprise Integration",
+        "paragraphs": [
+          "Claude 4 Opus pricing starts at $15 per million input tokens and $60 per million output tokens, representing a 20% discount over Claude 3.5 Opus at launch. A cheaper \"Claude 4 Sonnet\" variant arrives in Q1 2027.",
+          "Access is rolling out over 48 hours, with free-tier users receiving a limited daily quota of Claude 4 Sonnet rather than Opus. API keys registered before December 1, 2026, get a two-week credit window to test the new model.",
+          "Anthropic CEO Dario Amodei said in a briefing that Claude 4 Opus is \"optimized for reasoning over memorization,\" and that the company is already training a successor focused on agentic computer use expected in mid-2027."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "When was Claude 4 Opus released?",
+        "answer": "Anthropic released Claude 4 Opus on December 19, 2026."
+      },
+      {
+        "question": "What is the context window of Claude 4 Opus?",
+        "answer": "The model supports a 1.8 million token context window."
+      },
+      {
+        "question": "How much does Claude 4 Opus cost?",
+        "answer": "Pricing starts at $15 per million input tokens and $60 per million output tokens."
+      },
+      {
+        "question": "Is Claude 4 Opus available to free users?",
+        "answer": "Free-tier users receive a limited daily quota of Claude 4 Sonnet, not Opus, during the initial rollout."
+      },
+      {
+        "question": "What is Constitutional Reasoning?",
+        "answer": "It is a safety architecture that lets Claude 4 Opus self-critique outputs against dynamic principles before responding."
+      }
+    ]
+  },
+
+  {
     "slug": "openai-launches-gpt-ada-for-physics-breakthroughs",
     "title": "OpenAI Unveils GPT-Ada to Advance Complex Physics Research",
     "metaTitle": "OpenAI GPT-Ada Model Launch 2026 | Physics Breakthroughs",
