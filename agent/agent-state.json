@@ -597,6 +597,11 @@
       "published": [
         "openai-launches-gpt-ada-for-physics-breakthroughs"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "action": "news",
+      "slug": "anthropic-claude-4-opus-december-2026"
     }
   ],
   "publishedComparisons": [
@@ -691,7 +696,8 @@
     "openai-voyager-next-generation-ai-model-2026-12-21",
     "openai-gpt-6-2-cyber-daybreak-release-2026-12-22",
     "openai-gpt-live-1-2-2026-12-18",
-    "openai-launches-gpt-ada-for-physics-breakthroughs"
+    "openai-launches-gpt-ada-for-physics-breakthroughs",
+    "anthropic-claude-4-opus-december-2026"
   ],
   "publishedLaunches": [
     {
