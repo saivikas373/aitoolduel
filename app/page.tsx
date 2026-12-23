@@ -37,7 +37,7 @@ const featuredComparisons = [
     href: "/compare/gemini-vs-chatgpt",
     title: "Gemini vs ChatGPT",
     description:
-      "Google's AI powerhouse vs the chatbot that started it all. Which AI assistant delivers more value in 2025?",
+      "Google's AI powerhouse vs the chatbot that started it all. Which AI assistant delivers more value in 2026?",
     badge: "Hot",
     badgeColor: "bg-parchment text-ink-muted-80 border border-hairline",
     tags: ["Google", "Multimodal", "Search"],
