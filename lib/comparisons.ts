@@ -8140,7 +8140,7 @@ export const comparisons: ComparisonData[] = [
     "canonicalPath": "/compare/cursor-vs-windsurf",
     "h1": "Cursor vs Windsurf: Which AI Code Editor Wins in 2026?",
     "verdict": "Both tools offer exceptional AI-powered development experiences, but Cursor edges ahead with faster autocomplete and a more mature agent mode, making it the preferred choice for professional developers in 2026.",
-    "verdictWinner": "cursor",
+    "verdictWinner": "tool1",
     "tool1": {
       "name": "Cursor",
       "tagline": "AI-powered code editor with agentic autocomplete and chat",
@@ -8507,15 +8507,48 @@ export const comparisons: ComparisonData[] = [
         "paragraphs": []
       }
     ],
-    "pickTool1": "Why Choose Adobe Express? 1) Deep Adobe ecosystem integration; 2) Access to premium Adobe Stock assets; 3) Strong brand kit and style management; 4) Advanced video and animation tools; 5) Consistent cross‑platform design experience",
-    "pickTool2": "Why Choose Canva? 1) Vast template library for every niche; 2) Real‑time team collaboration; 3) Intuitive drag‑and‑drop UI; 4) Affordable premium plans with unlimited assets; 5) Powerful brand management and style guide tools",
+    "pickTool1": {
+      "heading": "Why Choose Adobe Express?",
+      "reasons": [
+        "Deep Adobe ecosystem integration",
+        "Access to premium Adobe Stock assets",
+        "Strong brand kit and style management",
+        "Advanced video and animation tools",
+        "Consistent cross‑platform design experience"
+      ]
+    },
+    "pickTool2": {
+      "heading": "Why Choose Canva?",
+      "reasons": [
+        "Vast template library for every niche",
+        "Real‑time team collaboration",
+        "Intuitive drag‑and‑drop UI",
+        "Affordable premium plans with unlimited assets",
+        "Powerful brand management and style guide tools"
+      ]
+    },
     "recommendationSummary": "Canva generally offers the most user‑friendly experience and the broadest template selection, making it ideal for social media and team projects. Adobe Express remains a strong option for users embedded in the Adobe ecosystem who need deeper brand integration and advanced design features.",
     "faqs": [
-      "Q: Is Adobe Express free to use? A: Yes, Adobe Express offers a free tier with core design tools, though premium features and Adobe Stock assets require a paid subscription.",
-      "Q: Can I collaborate with teammates in Adobe Express? A: Collaboration is limited in the free version; real‑time co‑editing is available for paid plans.",
-      "Q: Does Canva have a free plan? A: Canva provides a free plan with many templates and assets, but premium content and brand controls are locked behind a paid subscription.",
-      "Q: Which tool is better for video editing? A: Adobe Express includes more advanced video editing features, while Canva offers basic video creation suitable for short clips.",
-      "Q: Can I export designs in high‑resolution PDFs? A: Both tools allow high‑resolution PDF exports, but Adobe Express provides more control over PDF settings for print‑ready files."
+      {
+        "question": "Is Adobe Express free to use?",
+        "answer": "Yes, Adobe Express offers a free tier with core design tools, though premium features and Adobe Stock assets require a paid subscription."
+      },
+      {
+        "question": "Can I collaborate with teammates in Adobe Express?",
+        "answer": "Collaboration is limited in the free version; real‑time co‑editing is available for paid plans."
+      },
+      {
+        "question": "Does Canva have a free plan?",
+        "answer": "Canva provides a free plan with many templates and assets, but premium content and brand controls are locked behind a paid subscription."
+      },
+      {
+        "question": "Which tool is better for video editing?",
+        "answer": "Adobe Express includes more advanced video editing features, while Canva offers basic video creation suitable for short clips."
+      },
+      {
+        "question": "Can I export designs in high‑resolution PDFs?",
+        "answer": "Both tools allow high‑resolution PDF exports, but Adobe Express provides more control over PDF settings for print‑ready files."
+      }
     ]
   },
 ];
