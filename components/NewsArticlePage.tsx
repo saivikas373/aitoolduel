@@ -2,7 +2,7 @@
 import Link from "next/link";
 import type { NewsArticle } from "@/lib/news";
 
-export default function NewsArticlePage({ data }: { data: NewsArticle }) {
+export default function NewsArticlePage({ data, unverified }: { data: NewsArticle; unverified: boolean }) {
   return (
     <main className="max-w-3xl mx-auto px-4 py-12">
       {/* Breadcrumb */}
@@ -13,6 +13,12 @@ export default function NewsArticlePage({ data }: { data: NewsArticle }) {
         <span className="mx-2">/</span>
         <span className="text-ink-muted-80">{data.title}</span>
       </nav>
+
+      {unverified && (
+        <p role="note" className="card p-4 mb-8 text-sm text-ink-muted-80">
+          <strong className="text-ink">Unverified:</strong> we could not confirm this article against a reliable source. Please don&apos;t rely on its claims.
+        </p>
+      )}
 
       {/* Header */}
       <div className="mb-8">

@@ -43,11 +43,11 @@ function getSiteData() {
 
   // Read comparisons
   const comparisonsFile = fs.readFileSync(path.join(ROOT, "lib/comparisons.ts"), "utf8");
-  const compSlugs = [...comparisonsFile.matchAll(/slug:\s*["']([^"']+)["']/g)].map(m => m[1]);
+  const compSlugs = [...comparisonsFile.matchAll(/"?slug"?:\s*["']([^"']+)["']/g)].map(m => m[1]);
 
   // Read news
   const newsFile = fs.readFileSync(path.join(ROOT, "lib/news.ts"), "utf8");
-  const newsSlugs = [...newsFile.matchAll(/slug:\s*["']([^"']+)["']/g)].map(m => m[1]);
+  const newsSlugs = [...newsFile.matchAll(/"?slug"?:\s*["']([^"']+)["']/g)].map(m => m[1]);
 
   // Last 7 days of runs
   const today = new Date();

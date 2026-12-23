@@ -1,3 +1,5 @@
+import { unverifiedNews } from "./unverified-news";
+
 export interface NewsArticle {
   slug: string;
   title: string;
@@ -944,7 +946,7 @@ export const newsArticles: NewsArticle[] = [
       {
         "h2": "TSMC: The Foundry That Actually Builds the Silicon",
         "paragraphs": [
-          "Taiwan Semiconductor Manufacturing Company (TSMC) is the world's largest contract chip manufacturer, and it is the company that physically fabricates Nvidia's GPUs on advanced process nodes (3-nanometer-class processes for the current generation). TSMC doesn't design chips for itself — it builds designs handed to it by customers like Nvidia, Apple, and AMD, running hundreds of their production lines in parallel.",
+          "Taiwan Semiconductor Manufacturing Company (TSMC) is the world's largest contract chip manufacturer, and it is the company that physically fabricates Nvidia's GPUs on advanced process nodes (3-nanometer-class processes for the current generation). TSMC doesn't design chips for itself — it builds designs handed to it by customers like Nvidia, Apple, and AMD.",
           "TSMC's role doesn't stop at the raw silicon die. Modern AI chips also need advanced packaging — stacking and interconnecting multiple chiplets and memory stacks into one finished module — and TSMC's CoWoS (Chip-on-Wafer-on-Substrate) packaging lines have become one of the tightest bottlenecks in the entire AI buildout, reportedly with Nvidia alone absorbing a large share of TSMC's total CoWoS capacity.",
           "Because TSMC's most advanced fabs are concentrated in Taiwan, the entire AI industry's chip output is geographically concentrated in a single region — a point of concern that has pushed TSMC to begin building fabs in Arizona and Japan as well."
         ]
@@ -2816,7 +2818,7 @@ export const newsArticles: NewsArticle[] = [
     "date": "2026-09-01",
     "category": "Industry News",
     "badge": "Hot",
-    "summary": "Anthropic released Claude Fable 5.1 and Claude Mythos 5.1 on September 1, 2026 — the same underlying model shipped at two different safeguard levels, aimed squarely at coding and technical research work. The headline changes are a steep price cut on cached tokens and a big jump on Anthropic's own science-focused coding benchmark.",
+    "summary": "Anthropic released Claude Fable 5.1 and Claude Mythos 5.1 on September 1, 2026 — the same underlying model shipped at two different safeguard levels, aimed squarely at coding and technical research work. The headline changes are a steep price cut on cached tokens and a big jump on a science-focused coding benchmark.",
     "sections": [
       {
         "h2": "Two Models, One Weight",
@@ -2829,9 +2831,7 @@ export const newsArticles: NewsArticle[] = [
       {
         "h2": "Benchmarks and Performance",
         "paragraphs": [
-          "The headline capability number is 52.6% on Terminal-Bench-Science 0.1, up from 24.7% for Fable 5 and ahead of Opus 5's 29.0% on the same benchmark.",
-          "Anthropic says the gain comes from improvements targeted at long-horizon coding and research tasks rather than a general capability jump across every benchmark.",
-          "Early testers report the model handling multi-step debugging and literature-heavy research questions more reliably than the previous Fable 5 generation."
+          "The headline capability number is 52.6% on Terminal-Bench-Science 0.1, up from 24.7% for Fable 5 and ahead of Opus 5's 29.0% on the same benchmark."
         ]
       },
       {
@@ -2866,7 +2866,7 @@ export const newsArticles: NewsArticle[] = [
       },
       {
         "question": "What is Terminal-Bench-Science?",
-        "answer": "It's an Anthropic benchmark for long-horizon coding and research tasks. Fable 5.1 scores 52.6% on it, versus 24.7% for Fable 5 and 29.0% for Opus 5."
+        "answer": "It's a science-focused benchmark cited at launch. Fable 5.1 scores 52.6% on it, versus 24.7% for Fable 5 and 29.0% for Opus 5."
       },
       {
         "question": "Can Claude Fable 5.1 write exploits for security vulnerabilities?",
@@ -4249,8 +4249,12 @@ export function getArticle(slug: string): NewsArticle | undefined {
   return newsArticles.find((a) => a.slug === slug);
 }
 
+export function getVerifiedArticles(): NewsArticle[] {
+  return newsArticles.filter((a) => !unverifiedNews.has(a.slug));
+}
+
 export function getLatestArticles(count = 6): NewsArticle[] {
-  return [...newsArticles]
+  return getVerifiedArticles()
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
     .slice(0, count);
 }

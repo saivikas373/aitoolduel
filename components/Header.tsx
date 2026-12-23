@@ -1,30 +1,13 @@
 import Link from "next/link";
 
 const navLinks = [
+  { href: "/compare", label: "All Comparisons" },
   { href: "/news", label: "AI News" },
   { href: "/tools", label: "Tools Directory" },
   { href: "/tools/ai-detector", label: "AI Detector" },
   { href: "/tools/prompt-generator", label: "Prompt Generator" },
   { href: "/best-ai-tools", label: "Best AI Tools" },
   { href: "/about", label: "About" },
-  { href: "/compare/chatgpt-vs-claude", label: "ChatGPT vs Claude" },
-  { href: "/compare/gemini-vs-chatgpt", label: "Gemini vs ChatGPT" },
-  { href: "/compare/claude-vs-gemini", label: "Claude vs Gemini" },
-  { href: "/compare/midjourney-vs-dalle", label: "Midjourney vs DALL-E" },
-  { href: "/compare/github-copilot-vs-cursor", label: "Copilot vs Cursor" },
-  { href: "/compare/cursor-vs-github-copilot", label: "Cursor vs Copilot" },
-  { href: "/compare/perplexity-vs-google", label: "Perplexity vs Google" },
-  { href: "/compare/chatgpt-vs-google", label: "ChatGPT vs Google" },
-  { href: "/compare/canva-ai-vs-adobe-firefly", label: "Canva vs Firefly" },
-  { href: "/compare/elevenlabs-vs-adobe-firefly", label: "ElevenLabs vs Firefly" },
-  { href: "/compare/claude-code-vs-codex", label: "Claude Code vs Codex" },
-  { href: "/compare/grok-vs-chatgpt", label: "Grok vs ChatGPT" },
-  { href: "/compare/deepseek-vs-chatgpt", label: "DeepSeek vs ChatGPT" },
-  { href: "/compare/claude-opus-47-vs-gpt54", label: "Claude Opus 4.7 vs GPT-5.4" },
-  { href: "/compare/llama-vs-chatgpt", label: "Llama 4 vs ChatGPT" },
-  { href: "/compare/gpt-4o-vs-claude-sonnet-4", label: "GPT-4o vs Claude Sonnet 4" },
-  { href: "/compare/chatgpt-vs-meta-ai", label: "ChatGPT vs Meta AI" },
-  { href: "/compare/perplexity-vs-chatgpt", label: "Perplexity vs ChatGPT" },
 ];
 
 export default function Header() {
@@ -55,6 +38,9 @@ export default function Header() {
 
           {/* Mobile: show key links */}
           <div className="flex lg:hidden items-center gap-3">
+            <Link href="/compare" className="text-white/70 hover:text-primary-on-dark text-sm font-semibold transition-colors">
+              Compare
+            </Link>
             <Link href="/tools" className="text-white/70 hover:text-primary-on-dark text-sm font-semibold transition-colors">
               Tools
             </Link>

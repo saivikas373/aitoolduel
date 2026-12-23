@@ -46,6 +46,11 @@ export default function Footer() {
               Comparisons
             </h3>
             <ul className="space-y-2">
+              <li>
+                <Link href="/compare" className="text-sm hover:text-primary-on-dark transition-colors">
+                  All Comparisons
+                </Link>
+              </li>
               {comparisons.map((c) => (
                 <li key={c.href}>
                   <Link
@@ -129,8 +134,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t border-white/10 text-xs text-white/40 text-center">
-          © {new Date().getFullYear()} AIToolDuel.com · All comparisons are
-          based on independent research and testing.
+          © {new Date().getFullYear()} AIToolDuel.com · Ratings are
+          editorial opinion. Check official sites for current pricing.
         </div>
       </div>
     </footer>

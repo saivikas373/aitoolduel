@@ -11,11 +11,11 @@ export const metadata: Metadata = {
     title: "AI Tools Directory 2026 – Browse 20+ Top AI Tools",
     description:
       "Browse and compare 20+ top AI tools by category. Find the best AI tool for writing, coding, images, search, and productivity.",
-    url: "https://aitoolduel.com/tools",
+    url: "https://www.aitoolduel.com/tools",
     type: "website",
   },
   alternates: {
-    canonical: "https://aitoolduel.com/tools",
+    canonical: "https://www.aitoolduel.com/tools",
   },
 };
 

@@ -102,6 +102,8 @@ function TableRow({
 
 export default function ComparisonPage({ data }: { data: ComparisonData }) {
   const { tool1, tool2 } = data;
+  const introSections = data.introSections.filter((s) => s.paragraphs.length > 0);
+  const deepDiveSections = data.deepDiveSections.filter((s) => s.paragraphs.length > 0);
 
   const verdictColors: Record<string, string> = {
     tool1: "bg-white/10 text-white border-white/20",
@@ -195,7 +197,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
         </div>
 
         {/* ── INTRO ── */}
-        {data.introSections.map((section) => (
+        {introSections.map((section) => (
           <section key={section.h2} className="mb-8 prose-content">
             <h2>{section.h2}</h2>
             {section.paragraphs.map((p, i) => (
@@ -323,7 +325,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
 
         {/* ── DEEP DIVE SECTIONS ── */}
         <div className="prose-content mb-10">
-          {data.deepDiveSections.map((section) => (
+          {deepDiveSections.map((section) => (
             <section key={section.h2}>
               <h2>{section.h2}</h2>
               {section.paragraphs.map((p, i) => (

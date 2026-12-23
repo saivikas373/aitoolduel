@@ -55,13 +55,14 @@ jobs:
         run: npm ci
 
       - name: Run master agent
+        id: publish
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
         run: node agent/master-agent.mjs
 
       - name: Notify success via GitHub issue
-        if: success()
+        if: steps.publish.outputs.published == 'true'
         run: |
           gh issue create \
             --title "✅ Agent published new content - $(date +%Y-%m-%d)" \
@@ -76,7 +77,7 @@ jobs:
         run: |
           gh issue create \
             --title "❌ Agent FAILED - $(date +%Y-%m-%d) - ACTION NEEDED" \
-            --body "The auto-publish agent failed today. Check logs: https://github.com/saivikas373/aitoolduel/actions" \
+            --body "The auto-publish agent could not publish today. The live site was not changed. Check logs: https://github.com/saivikas373/aitoolduel/actions" \
             --label "bug" \
             --repo saivikas373/aitoolduel || true
         env:

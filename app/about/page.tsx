@@ -23,7 +23,7 @@ export default function AboutPage() {
           About AI Tool Duel
         </h1>
         <p className="text-xl text-ink-muted-48 leading-relaxed">
-          We test, compare, and review AI tools so you can make confident decisions — without wading through hype, paid placements, or vague "it depends" answers.
+          We compare AI tools side by side so you can make confident decisions — without wading through hype, paid placements, or vague "it depends" answers.
         </p>
       </div>
 
@@ -33,15 +33,14 @@ export default function AboutPage() {
           <h2 className="text-xl font-bold text-ink mb-3">Who We Are</h2>
           <p>
             AI Tool Duel is an independent AI tool review and comparison website founded in
-            2026. We are a small, dedicated team of writers, researchers, and technology
-            enthusiasts who spend our days testing AI tools across dozens of real-world
-            tasks — writing, coding, image generation, research, productivity, and more.
+            2026. We cover tools for writing, coding, image generation, research,
+            productivity, and more.
           </p>
           <p className="mt-3">
             We are not affiliated with any AI company. We don't accept payment for
             editorial coverage, and our comparison verdicts are never influenced by
-            advertising relationships. When we say one tool beats another, it's because
-            our testing showed it — not because someone paid us to say so.
+            advertising relationships. When we say one tool beats another, it's
+            because we think it is the better choice, not because someone paid us to say so.
           </p>
         </section>
 
@@ -57,7 +56,7 @@ export default function AboutPage() {
           <p className="mt-3">
             Our mission is simple: <strong>help people choose the right AI tools through
             honest, practical comparisons.</strong> We believe the best way to do that is
-            to test tools ourselves, present the data clearly, and give you a direct
+            to present the information clearly and give you a direct
             recommendation — while being transparent about the trade-offs. We won't
             tell you "both tools are great, it depends on your use case" and leave you
             where you started. We'll tell you which one wins, and why.
@@ -67,12 +66,11 @@ export default function AboutPage() {
         <section>
           <h2 className="text-xl font-bold text-ink mb-3">What We Do</h2>
           <p>
-            For each comparison on AI Tool Duel, we put both tools through a structured
-            evaluation covering the scenarios that matter most to real users: writing
-            quality, coding capability, accuracy, speed, ease of use, context handling,
-            and value for money. We document our findings in detailed side-by-side
-            breakdowns with comparison tables, pros and cons, and clear pick guides for
-            different types of users.
+            Each comparison looks at what matters most to real users, such as features,
+            pricing, speed, ease of use, and value for money, with a side-by-side table,
+            pros and cons, and a pick guide for different types of users. Our comparisons
+            are drafted with the help of AI and are not based on hands-on lab testing, so
+            treat ratings as editorial opinion.
           </p>
           <p className="mt-3">
             Beyond comparisons, we build free tools — like our AI Text Detector and AI
@@ -80,10 +78,9 @@ export default function AboutPage() {
             one. Everything on the site is free to use with no account required.
           </p>
           <p className="mt-3">
-            We keep our reviews up to date. AI tools change rapidly — new model versions,
-            pricing updates, and feature launches happen constantly. We revisit
-            comparisons regularly to make sure the guidance we give reflects how the
-            tools actually perform today, not six months ago.
+            AI tools change rapidly, and some details here may be out of date. Check the
+            official site for current pricing and limits before you buy, and tell us if you
+            spot a mistake so we can fix it.
           </p>
         </section>
 
@@ -96,7 +93,7 @@ export default function AboutPage() {
             </li>
             <li className="flex gap-3">
               <span className="text-primary font-bold shrink-0 mt-0.5">✓</span>
-              <span><strong>Hands-on testing.</strong> Every comparison reflects real usage across dozens of tasks, not just a summary of marketing materials.</span>
+              <span><strong>Open about our process.</strong> We tell you how our comparisons are made, including where we use AI.</span>
             </li>
             <li className="flex gap-3">
               <span className="text-primary font-bold shrink-0 mt-0.5">✓</span>
@@ -108,7 +105,7 @@ export default function AboutPage() {
             </li>
             <li className="flex gap-3">
               <span className="text-primary font-bold shrink-0 mt-0.5">✓</span>
-              <span><strong>Kept current.</strong> We update comparisons when tools change significantly — so you're always reading current information.</span>
+              <span><strong>Corrections welcome.</strong> If something is wrong or out of date, tell us and we will fix it.</span>
             </li>
           </ul>
         </section>

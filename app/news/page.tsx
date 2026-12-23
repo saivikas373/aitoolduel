@@ -4,18 +4,18 @@ import { getLatestArticles } from "@/lib/news";
 
 export const metadata: Metadata = {
   title: "AI News 2026 – Latest AI Tool Updates & Releases | AI Tool Duel",
-  description: "Stay up to date with the latest AI tool news, model releases, and industry updates. Fresh AI news published weekly.",
+  description: "Stay up to date with the latest AI tool news, model releases, and industry updates.",
   alternates: { canonical: "https://www.aitoolduel.com/news" },
 };
 
 export default function NewsPage() {
-  const articles = getLatestArticles(20);
+  const articles = getLatestArticles(60);
 
   return (
     <main className="max-w-5xl mx-auto px-4 py-12">
       <div className="mb-10">
         <h1 className="text-4xl font-bold text-ink mb-3">AI News & Updates</h1>
-        <p className="text-lg text-ink-muted-48">The latest AI tool releases, model updates, and industry news — updated weekly.</p>
+        <p className="text-lg text-ink-muted-48">The latest AI tool releases, model updates, and industry news.</p>
       </div>
 
       {articles.length === 0 ? (

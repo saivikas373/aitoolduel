@@ -10,11 +10,11 @@ export const metadata: Metadata = {
     title: "Best AI Tools 2026 – Top Picks for Writing, Coding, Images & More",
     description:
       "Find the best AI tools for writing, coding, image generation, and productivity in 2026. Honest recommendations with comparisons.",
-    url: "https://aitoolduel.com/best-ai-tools",
+    url: "https://www.aitoolduel.com/best-ai-tools",
     type: "article",
   },
   alternates: {
-    canonical: "https://aitoolduel.com/best-ai-tools",
+    canonical: "https://www.aitoolduel.com/best-ai-tools",
   },
 };
 

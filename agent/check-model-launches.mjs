@@ -12,9 +12,9 @@ import OpenAI from "openai";
 import Parser from "rss-parser";
 import fs from "fs";
 import path from "path";
-import { execSync } from "child_process";
 import { fileURLToPath } from "url";
 import { requestIndexing } from "./search-console.mjs";
+import { articleErrors, generateValid, assertSiteBuilds, commitAndPush } from "./publish-guard.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
@@ -30,7 +30,6 @@ if (fs.existsSync(envFile)) {
 
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
-const GITHUB_REPO = "saivikas373/aitoolduel";
 // "openrouter/free" is OpenRouter's own router slug — it always resolves
 // to whatever free-tier models currently exist, so it doesn't go stale
 // the way a specific "<model>:free" slug does when that model rotates
@@ -38,6 +37,7 @@ const GITHUB_REPO = "saivikas373/aitoolduel";
 const MODEL = "openrouter/free";
 
 if (!OPENROUTER_API_KEY) { console.error("❌ Missing OPENROUTER_API_KEY"); process.exit(1); }
+if (!GITHUB_TOKEN) { console.error("❌ Missing GITHUB_TOKEN"); process.exit(1); }
 
 const llm = new OpenAI({ apiKey: OPENROUTER_API_KEY, baseURL: "https://openrouter.ai/api/v1" });
 const today = new Date().toISOString().split("T")[0];
@@ -184,18 +184,10 @@ If none qualify, respond {"launches":[]}`;
 
 // ─── Step 3: Write a factual article for a launch ────────────────────────────
 
-function fixSections(secs) {
-  return (secs || []).map((s) => {
-    const out = {};
-    out.h2 = s.h2 || s.heading || s.sectionTitle || s.title || "Overview";
-    if (Array.isArray(s.paragraphs)) out.paragraphs = s.paragraphs;
-    else {
-      const text = s.content || s.body || s.text || "";
-      const parts = text.split(/(?<=\. )/);
-      const mid = Math.ceil(parts.length / 2);
-      out.paragraphs = [parts.slice(0, mid).join(""), parts.slice(mid).join("")].filter(Boolean);
-    }
-    return out;
+function fixSections(sections) {
+  return (Array.isArray(sections) ? sections : []).map((s) => {
+    const body = s?.paragraphs ?? s?.content ?? s?.body ?? s?.text;
+    return { h2: s?.h2 || s?.heading || s?.sectionTitle || s?.title, paragraphs: Array.isArray(body) ? body : [body] };
   });
 }
 
@@ -229,8 +221,11 @@ Respond with ONLY valid JSON:
 }
 Requirements: 4-5 sections, 3 paragraphs each, 5 FAQs, all grounded in the facts given above.`;
 
-  const article = await askLLM(prompt);
-  article.sections = fixSections(article.sections);
+  const article = await generateValid(async (feedback) => {
+    const draft = await askLLM(prompt + feedback);
+    draft.sections = fixSections(draft.sections);
+    return draft;
+  }, articleErrors);
 
   // Ensure slug uniqueness
   if (existingSlugs.includes(article.slug)) article.slug = `${article.slug}-${Date.now().toString().slice(-4)}`;
@@ -250,41 +245,8 @@ Requirements: 4-5 sections, 3 paragraphs each, 5 FAQs, all grounded in the facts
   }
   fs.writeFileSync(newsPath, newsContent);
 
-  updateSitemap(article.slug);
   console.log(`✅ Article ready: /news/${article.slug}`);
   return article.slug;
-}
-
-function updateSitemap(slug) {
-  const sitemapPath = path.join(ROOT, "app", "sitemap.ts");
-  let content = fs.readFileSync(sitemapPath, "utf8");
-  if (!content.includes(slug)) {
-    content = content.replace(
-      /(\s*\]\s*;?\s*}?\s*$)/,
-      `    { url: \`\${baseUrl}/news/${slug}\`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.9 },\n$1`
-    );
-    fs.writeFileSync(sitemapPath, content);
-  }
-}
-
-// ─── Step 4: Commit & push ────────────────────────────────────────────────────
-
-function pushToGitHub(message) {
-  if (!GITHUB_TOKEN) { console.log("⚠️  No GITHUB_TOKEN — skipping push"); return false; }
-  try {
-    execSync(`git config user.email "agent@aitoolduel.com"`, { cwd: ROOT });
-    execSync(`git config user.name "AI Agent"`, { cwd: ROOT });
-    execSync(`git add -A`, { cwd: ROOT });
-    execSync(`git commit -m "${message}"`, { cwd: ROOT });
-    const remote = `https://saivikas373:${GITHUB_TOKEN}@github.com/${GITHUB_REPO}.git`;
-    execSync(`git push "${remote}" HEAD:main 2>&1`, { cwd: ROOT });
-    console.log("✅ Pushed to GitHub — Vercel deploying...");
-    return true;
-  } catch (e) {
-    if (e.message.includes("nothing to commit")) return true;
-    console.error("❌ Push failed:", e.message);
-    return false;
-  }
 }
 
 // ─── MAIN ────────────────────────────────────────────────────────────────────
@@ -310,16 +272,19 @@ try {
   }
 
   const publishedSlugs = [];
+  const failures = [];
 
   for (const launch of launches) {
     const newsPath = path.join(ROOT, "lib", "news.ts");
-    const existingSlugs = [...fs.readFileSync(newsPath, "utf8").matchAll(/slug:\s*["']([^"']+)["']/g)].map((m) => m[1]);
+    const existingSlugs = [...fs.readFileSync(newsPath, "utf8").matchAll(/"?slug"?:\s*["']([^"']+)["']/g)].map((m) => m[1]);
 
     let slug = null;
     try {
       slug = await writeLaunchArticle(launch, existingSlugs);
+      if (slug) assertSiteBuilds();
     } catch (e) {
       console.error(`❌ Failed to write article for ${launch.provider} ${launch.modelName}:`, e.message);
+      failures.push(`${launch.provider} ${launch.modelName}`);
       continue;
     }
     if (!slug) continue;
@@ -328,18 +293,23 @@ try {
     state.publishedNews.push(slug);
     publishedSlugs.push(slug);
 
-    const pushed = pushToGitHub(`feat: add news article - ${launch.provider} ${launch.modelName} launch`);
-    if (pushed) await requestIndexing(`/news/${slug}`);
+    saveState(state);
+    commitAndPush(`feat: add news article - ${launch.provider} ${launch.modelName} launch`, GITHUB_TOKEN);
+    await requestIndexing(`/news/${slug}`);
   }
 
   state.runs.push({ date: today, action: "launch-check", found: launches.length, published: publishedSlugs });
   saveState(state);
-  pushToGitHub(`chore: update agent state after launch watch - ${today}`);
+  commitAndPush(`chore: update agent state after launch watch - ${today}`, GITHUB_TOKEN);
 
   setGithubOutput("published", publishedSlugs.length > 0 ? "true" : "false");
   setGithubOutput("slug", publishedSlugs[0] || "");
 
   console.log(`\n✅ Launch watch complete! Published ${publishedSlugs.length} article(s).`);
+  if (failures.length > 0) {
+    console.error(`❌ Not published: ${failures.join(", ")}`);
+    process.exit(1);
+  }
 } catch (e) {
   console.error("❌ Model launch watch failed:", e.message);
   setGithubOutput("published", "false");

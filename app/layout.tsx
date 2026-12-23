@@ -57,11 +57,6 @@ export default function RootLayout({
     "name": "AI Tool Duel",
     "url": "https://www.aitoolduel.com",
     "description": "Honest AI tool comparisons and reviews",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.aitoolduel.com/compare/{search_term_string}",
-      "query-input": "required name=search_term_string"
-    },
     "publisher": {
       "@type": "Organization",
       "name": "AI Tool Duel",

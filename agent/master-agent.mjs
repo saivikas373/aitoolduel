@@ -6,9 +6,9 @@
 import OpenAI from "openai";
 import fs from "fs";
 import path from "path";
-import { execSync } from "child_process";
 import { fileURLToPath } from "url";
 import { requestIndexing } from "./search-console.mjs";
+import { comparisonErrors, generateValid, assertSiteBuilds, commitAndPush } from "./publish-guard.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
@@ -24,7 +24,6 @@ if (fs.existsSync(envFile)) {
 
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
-const GITHUB_REPO = "saivikas373/aitoolduel";
 // "openrouter/free" is OpenRouter's own router slug — it always resolves
 // to whatever free-tier models currently exist, so it doesn't go stale
 // the way a specific "<model>:free" slug does when that model rotates
@@ -32,6 +31,7 @@ const GITHUB_REPO = "saivikas373/aitoolduel";
 const MODEL = "openrouter/free";
 
 if (!OPENROUTER_API_KEY) { console.error("❌ Missing OPENROUTER_API_KEY"); process.exit(1); }
+if (!GITHUB_TOKEN) { console.error("❌ Missing GITHUB_TOKEN"); process.exit(1); }
 
 const llm = new OpenAI({ apiKey: OPENROUTER_API_KEY, baseURL: "https://openrouter.ai/api/v1" });
 const today = new Date().toISOString().split("T")[0];
@@ -117,65 +117,65 @@ const COMPARISON_QUEUE = [
   "cursor vs windsurf",
   "perplexity vs you.com",
   "adobe express vs canva",
-  "chatgpt vs wolfram alpha",
+  "leonardo ai vs midjourney",
+  "descript vs riverside",
+  "notebooklm vs chatgpt",
+  "grammarly vs quillbot",
+  "gamma vs canva",
+  "suno vs udio",
+  "ideogram vs midjourney",
+  "replit vs cursor",
+  "bolt vs lovable",
+  "deepl vs google translate",
+  "clickup ai vs notion ai",
+  "fathom vs otter ai",
 ];
 
-// ─── Step 1: Decide what to publish today ────────────────────────────────────
+// ─── Repair the field-name mistakes free models commonly make ────────────────
 
-async function decideTodaysAction(state) {
-  const runCount = state.runs.length;
-  // Alternate: comparison on even runs, news on odd runs
-  if (runCount % 2 === 0) {
-    const next = COMPARISON_QUEUE.find(t => !state.publishedComparisons.includes(t));
-    return { type: "comparison", topic: next || null };
-  } else {
-    return { type: "news" };
+function normalizeComparison(data, slug) {
+  data.slug = slug;
+  data.canonicalPath = `/compare/${slug}`;
+  for (const tool of [data.tool1, data.tool2]) {
+    if (typeof tool?.freeTier === "boolean") tool.freeTier = tool.freeTier ? "Yes — free tier available" : "No free tier";
+    if (tool && typeof tool.rating === "string") tool.rating = Number.parseFloat(tool.rating);
   }
+  const fixSections = (sections) => (Array.isArray(sections) ? sections : []).map((s) => {
+    const body = s?.paragraphs ?? s?.content ?? s?.body ?? s?.text;
+    return { h2: s?.h2 || s?.heading || s?.sectionTitle || s?.title, paragraphs: Array.isArray(body) ? body : [body] };
+  });
+  data.introSections = fixSections(data.introSections);
+  data.deepDiveSections = fixSections(data.deepDiveSections);
+  return data;
 }
 
-// ─── Step 2: Generate & publish comparison ───────────────────────────────────
+// ─── Generate & publish comparison ───────────────────────────────────
+
+const topicSlug = (topic) => topic.toLowerCase().trim().replace(/\s+/g, "-");
 
 async function publishComparison(topic) {
   console.log(`\n📝 Publishing comparison: "${topic}"`);
 
   const [tool1Name, tool2Name] = topic.split(/\s+vs\s+/i).map(s => s.trim());
-  const slug = `${tool1Name.toLowerCase().replace(/\s+/g, "-")}-vs-${tool2Name.toLowerCase().replace(/\s+/g, "-")}`;
+  const slug = topicSlug(topic);
 
-  const data = await askLLM(
-    `Generate ComparisonData JSON for: "${tool1Name} vs ${tool2Name}"\nslug: "${slug}"\ncanonicalPath: "/compare/${slug}"`,
+  const data = await generateValid(async (feedback) => normalizeComparison(await askLLM(
+    `Generate ComparisonData JSON for: "${tool1Name} vs ${tool2Name}"\nslug: "${slug}"\ncanonicalPath: "/compare/${slug}"${feedback}`,
     `You are an expert AI tool reviewer. Generate detailed, honest, SEO-optimized comparison data.
+Never claim that you or the site tested, tried or measured the tools. If you are not sure of a price or limit, describe it generally and tell readers to check the official site.
 Respond with ONLY valid JSON — no markdown. Match this exact structure with these fields:
 slug, metaTitle (under 65 chars with 2026), metaDescription (140-160 chars), canonicalPath, h1, verdict, verdictWinner ("tool1"|"tool2"|"tie"),
 tool1 and tool2 each with: name, tagline, pricing, freeTier, speed, bestFor, rating (1-5), pros (6-8 items), cons (4-6 items), ctaUrl, ctaLabel,
-introSections (1 section, 3 paragraphs), deepDiveSections (3-4 sections), pickTool1 (heading + 4-5 reasons), pickTool2 (heading + 4-5 reasons),
-recommendationSummary (2-3 sentences), faqs (5 FAQs with question + answer).`
-  );
-
-  // ── Sanitize field names before writing ──
-  if (typeof data.tool1?.freeTier === "boolean") data.tool1.freeTier = data.tool1.freeTier ? "Yes — free tier available" : "No free tier";
-  if (typeof data.tool2?.freeTier === "boolean") data.tool2.freeTier = data.tool2.freeTier ? "Yes — free tier available" : "No free tier";
-  const fixSecs = secs => (secs || []).map(s => {
-    const out = {};
-    out.h2 = s.h2 || s.heading || s.sectionTitle || s.title || "Overview";
-    if (Array.isArray(s.paragraphs)) out.paragraphs = s.paragraphs;
-    else {
-      const text = s.content || s.body || s.text || "";
-      const parts = text.split(/(?<=\. )/); const mid = Math.ceil(parts.length / 2);
-      out.paragraphs = [parts.slice(0,mid).join(""), parts.slice(mid).join("")].filter(Boolean);
-    }
-    return out;
-  });
-  data.introSections = fixSecs(data.introSections);
-  data.deepDiveSections = fixSecs(data.deepDiveSections);
+introSections (1 section: {"h2": string, "paragraphs": 3 strings}), deepDiveSections (3-4 sections, each {"h2": string, "paragraphs": 2-3 strings}), pickTool1 and pickTool2 (each {"heading": string, "reasons": 4-5 strings}),
+recommendationSummary (2-3 sentences), faqs (5 objects, each {"question": string, "answer": string}).`
+  ), slug), comparisonErrors);
 
   // Add to comparisons.ts
   const comparisonsPath = path.join(ROOT, "lib", "comparisons.ts");
   let content = fs.readFileSync(comparisonsPath, "utf8");
-  if (!content.includes(`slug: "${slug}"`)) {
-    const insertPoint = content.lastIndexOf("];");
-    content = content.slice(0, insertPoint) + `\n  ${JSON.stringify(data, null, 2).replace(/^/gm, "  ").trim()},\n` + content.slice(insertPoint);
-    fs.writeFileSync(comparisonsPath, content);
-  }
+  const insertPoint = content.lastIndexOf("];");
+  content = content.slice(0, insertPoint) + `\n  ${JSON.stringify(data, null, 2).replace(/^/gm, "  ").trim()},\n` + content.slice(insertPoint);
+  fs.writeFileSync(comparisonsPath, content);
 
   // Create page
   const pageDir = path.join(ROOT, "app", "compare", slug);
@@ -200,151 +200,8 @@ export default function Page() {
   return <ComparisonPage data={data} />;
 }`);
 
-  // Update sitemap
-  updateSitemap(`/compare/${slug}`, 0.9);
-
   console.log(`✅ Comparison ready: /compare/${slug}`);
   return slug;
-}
-
-// ─── Step 3: Generate & publish news ─────────────────────────────────────────
-
-async function publishNews() {
-  console.log(`\n📰 Publishing news article for ${today}...`);
-
-  // Read existing slugs to avoid duplicates
-  const newsPath = path.join(ROOT, "lib", "news.ts");
-  let newsContent = fs.readFileSync(newsPath, "utf8");
-  const existingSlugs = [...newsContent.matchAll(/slug:\s*["']([^"']+)["']/g)].map(m => m[1]);
-
-  // Pick a topic angle based on existing count to ensure variety
-  const topicAngles = [
-    "the biggest AI model release or major version update this week (e.g. GPT-5, Claude 4, Gemini Ultra)",
-    "AI coding tools and developer productivity news (Cursor, Copilot, Codex, Claude Code updates)",
-    "AI image and video generation tools (Midjourney, Runway, Sora, DALL-E, Pika updates)",
-    "AI business news: pricing changes, funding rounds, acquisitions, enterprise deals",
-    "new AI tools launched this week and major feature updates across the AI ecosystem",
-    "AI search and research tools (Perplexity, ChatGPT search, Google AI Overviews updates)",
-  ];
-  const angle = topicAngles[existingSlugs.length % topicAngles.length];
-
-  const article = await askLLM(`You are an AI industry journalist. Today is ${today}.
-
-Write a news article focused on: ${angle}
-
-CRITICAL: Your slug MUST be specific to this topic (e.g. "cursor-vs-copilot-june-2026" or "midjourney-v7-update-june-2026").
-NEVER use generic names like "weekly-roundup" or "news-roundup".
-These slugs already exist — DO NOT use them: ${existingSlugs.join(", ")}
-
-Respond with ONLY valid JSON (no markdown):
-{
-  "slug": "topic-specific-kebab-slug-${today}",
-  "title": "compelling specific headline under 70 chars",
-  "metaTitle": "SEO title under 65 chars with year 2026",
-  "metaDescription": "140-160 chars with keywords",
-  "date": "${today}",
-  "category": "Industry News",
-  "badge": "Hot",
-  "summary": "2-3 sentence intro paragraph",
-  "sections": [{"h2": "section heading", "paragraphs": ["paragraph 1","paragraph 2","paragraph 3"]}],
-  "faqs": [{"question": "string", "answer": "string"}]
-}
-Requirements: 4-5 sections, 3 paragraphs each, 5 FAQs. Use real model names, specific details, dates.`);
-
-  // Ensure slug is unique
-  if (newsContent.includes(`"${article.slug}"`) || newsContent.includes(`'${article.slug}'`)) {
-    article.slug = `${article.slug}-${existingSlugs.length + 1}`;
-  }
-  if (newsContent.includes(`"${article.slug}"`) || newsContent.includes(`'${article.slug}'`)) {
-    console.log(`⚠️  News slug still duplicate, skipping news this run.`);
-    return null;
-  }
-
-  // Add to news.ts
-  const newEntry = `\n  ${JSON.stringify(article, null, 2).replace(/^/gm, "  ").trim()},\n`;
-  if (newsContent.includes("newsArticles: NewsArticle[] = [];")) {
-    newsContent = newsContent.replace("newsArticles: NewsArticle[] = [];", `newsArticles: NewsArticle[] = [${newEntry}];`);
-  } else {
-    newsContent = newsContent.replace(/export const newsArticles: NewsArticle\[] = \[/, `export const newsArticles: NewsArticle[] = [${newEntry}`);
-  }
-  fs.writeFileSync(newsPath, newsContent);
-
-  updateSitemap(`/news/${article.slug}`, 0.8);
-  console.log(`✅ News article ready: /news/${article.slug}`);
-  return article.slug;
-}
-
-// ─── Step 4: SEO improvements ────────────────────────────────────────────────
-
-async function improveSEO() {
-  console.log("\n🔍 Running SEO improvements...");
-
-  // Add JSON-LD schema to homepage if not present
-  const layoutPath = path.join(ROOT, "app", "layout.tsx");
-  let layout = fs.readFileSync(layoutPath, "utf8");
-
-  if (!layout.includes("WebSite") && !layout.includes("application/ld+json")) {
-    const schemaScript = `
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{__html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "WebSite",
-          "name": "AI Tool Duel",
-          "url": "https://www.aitoolduel.com",
-          "description": "Honest AI tool comparisons and reviews",
-          "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://www.aitoolduel.com/compare/{search_term_string}",
-            "query-input": "required name=search_term_string"
-          }
-        })}}
-      />`;
-
-    layout = layout.replace("</head>", `${schemaScript}\n      </head>`);
-    fs.writeFileSync(layoutPath, layout);
-    console.log("✅ Added JSON-LD schema markup to layout");
-  } else {
-    console.log("✅ Schema markup already present");
-  }
-}
-
-// ─── Helper: update sitemap ───────────────────────────────────────────────────
-
-function updateSitemap(urlPath, priority) {
-  const sitemapPath = path.join(ROOT, "app", "sitemap.ts");
-  let content = fs.readFileSync(sitemapPath, "utf8");
-  const slug = urlPath.split("/").pop();
-  if (!content.includes(slug)) {
-    content = content.replace(
-      /(\s*\]\s*;?\s*}?\s*$)/,
-      `    { url: \`\${baseUrl}${urlPath}\`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: ${priority} },\n$1`
-    );
-    fs.writeFileSync(sitemapPath, content);
-  }
-}
-
-// ─── Step 5: Commit & push ────────────────────────────────────────────────────
-
-function pushToGitHub(message) {
-  if (!GITHUB_TOKEN) { console.log("⚠️  No GITHUB_TOKEN — skipping push"); return false; }
-  try {
-    execSync(`git config user.email "agent@aitoolduel.com"`, { cwd: ROOT });
-    execSync(`git config user.name "AI Agent"`, { cwd: ROOT });
-    execSync(`git add -A`, { cwd: ROOT });
-    execSync(`git commit -m "${message}"`, { cwd: ROOT });
-    const remote = `https://saivikas373:${GITHUB_TOKEN}@github.com/${GITHUB_REPO}.git`;
-    execSync(`git push "${remote}" HEAD:main 2>&1`, { cwd: ROOT });
-    console.log("✅ Pushed to GitHub — Vercel deploying...");
-    return true;
-  } catch (e) {
-    if (e.message.includes("nothing to commit")) {
-      console.log("✅ Nothing new to commit");
-      return true;
-    }
-    console.error("❌ Push failed:", e.message);
-    return false;
-  }
 }
 
 // ─── MAIN ────────────────────────────────────────────────────────────────────
@@ -372,57 +229,30 @@ console.log("=".repeat(50));
 
 try {
   const state = getState();
-  const action = await decideTodaysAction(state);
-  let publishedSlug = null;
-  let publishedType = null; // "comparison" | "news"
-  let commitMsg = "";
+  const topic = COMPARISON_QUEUE.find(
+    (t) => !state.publishedComparisons.includes(t) && !fs.existsSync(path.join(ROOT, "app", "compare", topicSlug(t)))
+  );
 
-  if (action.type === "comparison" && action.topic) {
-    publishedSlug = await publishComparison(action.topic);
-    publishedType = "comparison";
-    state.publishedComparisons.push(action.topic);
-    commitMsg = `feat: add comparison - ${action.topic}`;
-  } else if (action.type === "news") {
-    publishedSlug = await publishNews();
-    if (!publishedSlug) {
-      // News was duplicate — fall back to publishing a comparison instead
-      console.log("⚠️  News skipped, publishing a comparison instead...");
-      const fallbackTopic = COMPARISON_QUEUE.find(t => !state.publishedComparisons.includes(t));
-      if (fallbackTopic) {
-        publishedSlug = await publishComparison(fallbackTopic);
-        publishedType = "comparison";
-        state.publishedComparisons.push(fallbackTopic);
-        commitMsg = `feat: add comparison - ${fallbackTopic}`;
-      }
-    } else {
-      publishedType = "news";
-      state.publishedNews.push(publishedSlug);
-      commitMsg = `feat: add weekly AI news - ${today}`;
-    }
-  } else {
-    console.log("✅ All comparisons published! Switching to news-only mode.");
-    publishedSlug = await publishNews();
-    publishedType = "news";
-    commitMsg = `feat: add weekly AI news - ${today}`;
+  // News comes only from check-model-launches.mjs, which works from real
+  // headlines. An LLM asked for "today's news" without a source invents it.
+  if (!topic) {
+    console.log("✅ Every queued comparison is published. Add topics to COMPARISON_QUEUE for more.");
+    process.exit(0);
   }
 
-  await improveSEO();
+  const slug = await publishComparison(topic);
+  assertSiteBuilds();
 
-  const pushed = pushToGitHub(commitMsg);
-
-  if (pushed && publishedSlug) {
-    console.log("\n📡 Notifying search engines...");
-    await requestIndexing(`/${publishedType === "news" ? "news" : "compare"}/${publishedSlug}`);
-  }
-
-  state.runs.push({ date: today, action: action.type, slug: publishedSlug });
+  state.publishedComparisons.push(topic);
+  state.runs.push({ date: today, action: "comparison", slug });
   saveState(state);
-  pushToGitHub(`chore: update agent state after master agent run - ${today}`);
+  commitAndPush(`feat: add comparison - ${topic}`, GITHUB_TOKEN);
 
-  console.log(`\n✅ Master agent complete!`);
-  console.log(`📊 Total runs: ${state.runs.length}`);
-  console.log(`📝 Comparisons published: ${state.publishedComparisons.length}`);
-  console.log(`📰 News articles published: ${state.publishedNews.length}`);
+  console.log("\n📡 Notifying search engines...");
+  await requestIndexing(`/compare/${slug}`);
+
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, "published=true\n");
+  console.log(`\n✅ Master agent complete! ${state.publishedComparisons.length} comparisons published.`);
 } catch (e) {
   console.error("❌ Master agent failed:", e.message);
   process.exit(1);

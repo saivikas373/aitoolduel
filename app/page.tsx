@@ -4,6 +4,7 @@ import AdSenseAd from "@/components/AdSenseAd";
 import Newsletter from "@/components/Newsletter";
 import ToolQuiz from "@/components/ToolQuiz";
 import { getLatestArticles } from "@/lib/news";
+import { comparisons as allComparisons } from "@/lib/comparisons";
 import { FadeIn, StaggerContainer, StaggerItem, HoverLift } from "@/components/motion";
 
 export const metadata: Metadata = {
@@ -14,15 +15,15 @@ export const metadata: Metadata = {
     title: "AI Tool Duel – Honest AI Tool Comparisons",
     description:
       "In-depth, honest comparisons of the most popular AI tools. ChatGPT vs Claude, Midjourney vs DALL-E, Perplexity vs Google, and more.",
-    url: "https://aitoolduel.com",
+    url: "https://www.aitoolduel.com",
     type: "website",
   },
   alternates: {
-    canonical: "https://aitoolduel.com",
+    canonical: "https://www.aitoolduel.com",
   },
 };
 
-const comparisons = [
+const featuredComparisons = [
   {
     href: "/compare/chatgpt-vs-claude",
     title: "ChatGPT vs Claude",
@@ -172,8 +173,8 @@ const comparisons = [
 const whyPoints = [
   {
     icon: "⚡",
-    title: "Actually Tested",
-    body: "Every comparison is based on real hands-on testing across dozens of tasks, not just marketing copy.",
+    title: "Beyond the Marketing",
+    body: "Every comparison covers the downsides as well as the strengths, so you can see where each tool falls short.",
   },
   {
     icon: "📊",
@@ -188,7 +189,7 @@ const whyPoints = [
   {
     icon: "🔄",
     title: "Kept Up To Date",
-    body: "AI tools change fast. We update our comparisons regularly to reflect the latest models and pricing.",
+    body: "AI tools change fast. We add new matchups every week. Always confirm current pricing on the official site.",
   },
 ];
 
@@ -200,7 +201,7 @@ export default function HomePage() {
       <section className="bg-tile1 text-white py-20 px-4">
         <FadeIn className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-white/10 text-white/80 border border-white/15 rounded-pill px-4 py-1.5 text-sm font-semibold mb-6">
-            <span>⚔</span> 16 Comparisons · 25+ Tools Reviewed
+            <span>⚔</span> {allComparisons.length} Comparisons
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-5 tracking-tight">
             AI Tool <span className="text-primary-on-dark">Duel</span>
@@ -312,7 +313,7 @@ export default function HomePage() {
         <section id="comparisons" className="py-12">
           <FadeIn className="text-center mb-10">
             <h2 className="text-3xl font-bold text-ink mb-3">
-              All Comparisons
+              Popular Comparisons
             </h2>
             <p className="text-ink-muted-48 text-lg">
               Pick a matchup to get the full breakdown
@@ -320,7 +321,7 @@ export default function HomePage() {
           </FadeIn>
 
           <StaggerContainer className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" staggerDelay={0.04}>
-            {comparisons.map((c) => (
+            {featuredComparisons.map((c) => (
               <StaggerItem key={c.href}>
                 <HoverLift>
                   <Link
@@ -366,6 +367,12 @@ export default function HomePage() {
               </StaggerItem>
             ))}
           </StaggerContainer>
+
+          <div className="text-center mt-10">
+            <Link href="/compare" className="btn-primary">
+              See all {allComparisons.length} comparisons →
+            </Link>
+          </div>
         </section>
 
         {/* ── NEWSLETTER ── */}
