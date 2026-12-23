@@ -2,9 +2,8 @@ name: Auto Publish Content
 
 on:
   schedule:
-    - cron: '0 8 * * 1'   # Monday 8am UTC
-    - cron: '0 8 * * 3'   # Wednesday 8am UTC
-    - cron: '0 8 * * 5'   # Friday 8am UTC
+    # Comparison publishing is paused: the model cannot look up current prices or
+    # product names. To resume, add back: '0 8 * * 1', '0 8 * * 3', '0 8 * * 5'
     - cron: '0 9 * * 0'   # Sunday 9am UTC — weekly report
   workflow_dispatch:       # Allow manual trigger from GitHub UI
 

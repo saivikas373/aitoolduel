@@ -89,9 +89,9 @@ const featuredComparisons = [
   },
   {
     href: "/compare/cursor-vs-github-copilot",
-    title: "Cursor vs GitHub Copilot",
+    title: "Switch from Copilot to Cursor?",
     description:
-      "The AI-native editor vs the universal coding assistant. Which tool makes developers most productive in 2026?",
+      "Already use one of them? See what changes, what teams pay, and how to test before you switch.",
     badge: "New",
     badgeColor: "bg-parchment text-ink-muted-80 border border-hairline",
     tags: ["Coding", "IDE", "Agent"],

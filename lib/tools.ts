@@ -70,12 +70,12 @@ export const tools: AiTool[] = [
     tagline: "AI-first code editor with agent mode for multi-file development.",
     category: "Coding",
     rating: 4.7,
-    url: "https://cursor.sh",
-    ctaLabel: "Try Cursor Free",
+    url: "https://grok.com/product/build",
+    ctaLabel: "Try It Free",
     color: "bg-slate-700",
     comparisons: [
-      { href: "/compare/cursor-vs-github-copilot", label: "vs Copilot" },
-      { href: "/compare/github-copilot-vs-cursor", label: "Copilot vs Cursor" },
+      { href: "/compare/github-copilot-vs-cursor", label: "vs Copilot" },
+      { href: "/compare/cursor-vs-github-copilot", label: "Should you switch?" },
     ],
   },
   {
@@ -89,7 +89,7 @@ export const tools: AiTool[] = [
     color: "bg-gray-800",
     comparisons: [
       { href: "/compare/github-copilot-vs-cursor", label: "vs Cursor" },
-      { href: "/compare/cursor-vs-github-copilot", label: "Cursor vs Copilot" },
+      { href: "/compare/cursor-vs-github-copilot", label: "Should you switch?" },
     ],
   },
   {
