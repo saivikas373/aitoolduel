@@ -64,7 +64,7 @@ function ToolAvatar({ name }: { name: string }) {
         /* eslint-disable-next-line @next/next/no-img-element */
         <img
           src={`https://www.google.com/s2/favicons?domain=${domain}&sz=64`}
-          alt={`${name} logo`}
+          alt=""
           width={40}
           height={40}
           style={{ borderRadius: "4px", objectFit: "contain" }}

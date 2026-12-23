@@ -44,7 +44,7 @@ const featuredComparisons = [
   },
   {
     href: "/compare/midjourney-vs-dalle",
-    title: "Midjourney vs DALL-E 3",
+    title: "Midjourney vs DALL-E",
     description:
       "The battle for AI image generation supremacy. Artistic quality vs ease of use — which image AI should you use?",
     badge: "Creative",

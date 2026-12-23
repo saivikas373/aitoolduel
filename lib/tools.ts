@@ -102,17 +102,17 @@ export const tools: AiTool[] = [
     ctaLabel: "Try Midjourney",
     color: "bg-purple-600",
     comparisons: [
-      { href: "/compare/midjourney-vs-dalle", label: "vs DALL-E 3" },
+      { href: "/compare/midjourney-vs-dalle", label: "vs DALL-E" },
     ],
   },
   {
     slug: "dalle",
-    name: "DALL-E 3",
+    name: "ChatGPT Images (formerly DALL-E)",
     tagline: "OpenAI's image generator with superior text rendering, built into ChatGPT.",
     category: "Image",
     rating: 4.2,
-    url: "https://openai.com/dall-e-3",
-    ctaLabel: "Try DALL-E 3",
+    url: "https://chatgpt.com",
+    ctaLabel: "Try ChatGPT Images",
     color: "bg-emerald-600",
     comparisons: [
       { href: "/compare/midjourney-vs-dalle", label: "vs Midjourney" },

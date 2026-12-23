@@ -4,7 +4,7 @@ import Newsletter from "./Newsletter";
 const comparisons = [
   { href: "/compare/chatgpt-vs-claude", label: "ChatGPT vs Claude" },
   { href: "/compare/gemini-vs-chatgpt", label: "Gemini vs ChatGPT" },
-  { href: "/compare/midjourney-vs-dalle", label: "Midjourney vs DALL-E 3" },
+  { href: "/compare/midjourney-vs-dalle", label: "Midjourney vs DALL-E" },
   {
     href: "/compare/github-copilot-vs-cursor",
     label: "GitHub Copilot vs Cursor",
