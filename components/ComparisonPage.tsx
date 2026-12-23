@@ -125,8 +125,6 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
       name: "AI Tool Duel",
       url: "https://www.aitoolduel.com",
     },
-    datePublished: "2026-04-02",
-    dateModified: "2026-04-08",
   };
 
   const faqJsonLd = {
