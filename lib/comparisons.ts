@@ -356,227 +356,163 @@ export const comparisons: ComparisonData[] = [
   // 3. Perplexity vs Google
   // ─────────────────────────────────────────────────────────────────
   {
-    slug: "perplexity-vs-google",
-    metaTitle: "Perplexity vs Google: Is AI Search Better? (2026 Test)",
-    metaDescription:
-      "Perplexity vs Google Search compared in 2026. We break down answer quality, citations, real-time results, local search, and privacy to help you decide if AI search can replace Google.",
-    canonicalPath: "/compare/perplexity-vs-google",
-    h1: "Perplexity vs Google: Is AI Search Better? (2026 Test)",
-    verdict: "Perplexity Wins for Research & Deep Answers",
-    verdictWinner: "tool1",
-    tool1: {
-      name: "Perplexity AI",
-      tagline: "AI-powered search that answers, not just links",
-      pricing: "$0 (free) · $20/month (Pro)",
-      freeTier: "Yes – generous free tier with real-time web access",
-      speed: "Fast (~3–5 seconds for sourced answers)",
-      bestFor: "Research, fact-finding, summarization, academic work",
-      rating: 4.6,
-      pros: [
-        "Direct, sourced answers instead of a list of blue links",
-        "Cites sources clearly so you can verify claims",
-        "Real-time web access — answers include today's information",
-        "Follow-up questions in conversational threads",
-        "Pro plan: choose GPT-4o, Claude, or Gemini as the backend",
-        "Spaces for organizing research topics",
-        "Less cluttered than Google (no SEO spam)",
+    "slug": "perplexity-vs-google",
+    "metaTitle": "Perplexity vs Google (2026): Answers, AI Mode and Traffic",
+    "metaDescription": "Perplexity vs Google Search in 2026: how answers, sources, price and traffic compare, how Google AI Mode changes things, and which one to use when.",
+    "canonicalPath": "/compare/perplexity-vs-google",
+    "h1": "Perplexity vs Google Search: Which Is Better in 2026?",
+    "verdict": "Use Perplexity for research questions where you want one clear answer with sources. Use Google for everything else, including local places, shopping, images and finding a specific website. Google's AI Mode has narrowed the gap, so most people don't need to switch.",
+    "verdictWinner": "tie",
+    "tool1": {
+      "name": "Perplexity",
+      "tagline": "AI search that writes an answer and shows its sources",
+      "pricing": "Free · Pro $20/month · Max $200/month",
+      "freeTier": "Yes — limited use of advanced features",
+      "speed": "Takes a few seconds to read sources and write an answer",
+      "bestFor": "Research, comparisons and questions with several parts",
+      "rating": 4.5,
+      "pros": [
+        "Gives a direct answer instead of a page of links",
+        "Shows numbered sources beside its claims",
+        "Easy to ask follow-up questions",
+        "Pro lets you choose between several AI models",
+        "Can search your own files as well as the web"
       ],
-      cons: [
-        "Smaller index than Google (may miss niche sources)",
-        "Can occasionally misattribute or hallucinate details",
-        "No image search, maps, shopping, or local results",
-        "Pro plan required for unlimited searches and advanced models",
-        "Less useful for navigational queries ('facebook login')",
-        "Newer and less trusted for life-critical queries",
+      "cons": [
+        "Weaker for local places, maps and directions",
+        "Can misread a source or state something wrong",
+        "Slower than Google for a quick fact",
+        "Advanced research features need a paid plan"
       ],
-      ctaUrl: "https://perplexity.ai",
-      ctaLabel: "Try Perplexity Free",
+      "ctaUrl": "https://www.perplexity.ai",
+      "ctaLabel": "Try Perplexity Free"
     },
-    tool2: {
-      name: "Google Search",
-      tagline: "The world's most comprehensive search engine",
-      pricing: "Free",
-      freeTier: "Yes – completely free",
-      speed: "Very fast (~1–2 seconds)",
-      bestFor:
-        "Finding specific pages, navigational queries, local search, shopping",
-      rating: 4.4,
-      pros: [
-        "Largest search index in the world (hundreds of billions of pages)",
-        "Unmatched local search (Maps, businesses, hours)",
-        "Image, video, news, and shopping search",
-        "AI Overviews for quick answers on many queries",
-        "Deeply trusted brand for over 25 years",
-        "Knowledge Graph for structured entity information",
-        "Completely free with no usage limits",
+    "tool2": {
+      "name": "Google Search",
+      "tagline": "The biggest search engine, now with AI answers built in",
+      "pricing": "Free, supported by ads",
+      "freeTier": "Yes — free to use",
+      "speed": "Almost instant for normal results; AI Mode takes a little longer",
+      "rating": 4.5,
+      "ctaUrl": "https://www.google.com",
+      "ctaLabel": "Use Google Search",
+      "bestFor": "Local search, shopping, images, news and finding websites",
+      "pros": [
+        "Best choice for maps, opening hours and local businesses",
+        "Very fast for simple facts",
+        "Image, video, news and shopping results",
+        "AI Mode answers longer questions and follow-ups",
+        "Free, with no account needed for normal search"
       ],
-      cons: [
-        "Results increasingly dominated by ads and SEO content",
-        "AI Overviews sometimes provide inaccurate information",
-        "Less effective for complex multi-part research questions",
-        "Requires you to visit multiple sites to synthesize information",
-        "Heavy data collection and profiling",
-        "Search results quality declining due to content spam",
-      ],
-      ctaUrl: "https://google.com",
-      ctaLabel: "Use Google Search",
+      "cons": [
+        "Ads can take up a lot of the page",
+        "You may need to open several sites to get a full answer",
+        "AI Overviews can contain mistakes",
+        "Quality varies when many pages copy each other"
+      ]
     },
-    introSections: [
+    "introSections": [
       {
-        h2: "The Search Engine Is Being Reinvented",
-        paragraphs: [
-          "For over two decades, 'searching the internet' meant typing keywords into Google and clicking through a list of blue links. That model is being fundamentally disrupted by AI-native search tools like Perplexity AI, which synthesizes information from across the web and delivers direct, sourced answers in seconds.",
-          "This doesn't mean Google is obsolete — far from it. Google's search index is incomparably vast, and for many types of queries (navigational, local, shopping, image), Google remains unmatched. But for research-heavy tasks, technical questions, and any query where you'd normally have to open five tabs and synthesize the results yourself, Perplexity is a genuine game-changer.",
-          "Perplexity launched in 2022 and has grown to over 10 million daily active users as of 2025, largely on the back of frustrated Google users who found that AI-synthesized answers simply saved them time. Google has responded aggressively with AI Overviews (rolling out to billions of searches), but the quality gap remains meaningful for power users who do serious research.",
-          "This comparison looks at both tools honestly — including where Google still wins — to help you decide when to use each, or whether Perplexity is worth replacing Google as your default search engine.",
-        ],
-      },
+        "h2": "What Is the Difference Between Perplexity and Google?",
+        "paragraphs": [
+          "Google finds web pages. Perplexity reads web pages and writes an answer for you. That is the simplest way to understand the two.",
+          "Search Google for \"best laptop for students\" and you get ads, links, videos and shopping results to explore. Ask Perplexity the same thing and you get a short written answer with numbered sources.",
+          "The line is less clear than it used to be. Google now shows AI Overviews above many results, and its AI Mode lets you ask follow-up questions much like Perplexity does."
+        ]
+      }
     ],
-    deepDiveSections: [
+    "deepDiveSections": [
       {
-        h2: "Answer Quality: Where Perplexity Shines",
-        paragraphs: [
-          "The core difference between Perplexity and Google is the output format. Google returns a list of links ranked by relevance and authority. Perplexity returns a synthesized, written answer that draws on multiple sources simultaneously, with inline citations you can click to verify. For research tasks — 'What are the side effects of metformin in elderly patients?' or 'How does React's useEffect cleanup work?' — Perplexity gives you a reading-ready answer in seconds instead of requiring you to synthesize 5 articles.",
-          "Google has responded with AI Overviews (formerly Search Generative Experience), which attempts to do the same thing at the top of search results. But AI Overviews has faced criticism for accuracy issues and doesn't yet match Perplexity's quality and reliability for complex research queries. Perplexity's answers are generally more detailed, better organized, and more clearly sourced.",
-          "For simple factual queries — 'What year was Einstein born?' or 'Capital of Thailand?' — Google's Knowledge Graph delivers instant, accurate answers in a card format. Perplexity can answer these too, but Google's structured data for simple facts is faster and more reliable.",
-        ],
+        "h2": "Perplexity vs Google at a Glance",
+        "paragraphs": [
+          "For a research question with several parts, start with Perplexity. For example: \"Compare heat pumps and gas boilers for a small house, with running costs.\" It brings several sources together in one answer.",
+          "For anything tied to a place, a product or a website, start with Google. Restaurant hours, directions, flight times, product prices and login pages are all quicker there.",
+          "For breaking news, use Google to see what several publishers are reporting. Then use Perplexity if you want the background explained."
+        ]
       },
       {
-        h2: "Source Quality and Citation Transparency",
-        paragraphs: [
-          "One of Perplexity's most compelling features is its transparent sourcing. Every claim in a Perplexity answer is linked to its source, shown as numbered citations that you can expand to see the full source list. This makes it much easier to evaluate the credibility of information and to dive deeper into any specific point that interests you.",
-          "Google's traditional results also link to sources, of course, but you have to evaluate each site's credibility yourself. Google's AI Overviews cite fewer sources and are less transparent about where specific claims come from. Perplexity's citation model is closer to how academic research works — claim-by-claim attribution — which builds more trust in the output.",
-          "That said, Perplexity is not infallible. The underlying language model can occasionally misinterpret or misattribute sources, and the quality of citations depends heavily on which sources Perplexity's index finds. For life-critical information (medical, legal, financial), always verify with primary sources regardless of which tool you use.",
-        ],
+        "h2": "Perplexity vs Google AI Mode",
+        "paragraphs": [
+          "This is now the closer comparison. Google's AI Mode breaks your question into several searches, reads the results and writes an answer with links. You can keep asking follow-up questions.",
+          "AI Mode is part of Google Search, so there is nothing new to install. It can also draw on Google's local, shopping and other data. Google said in May 2026 that AI Mode had passed 1 billion monthly users.",
+          "Perplexity still has some advantages. The page is built around sources, you can keep research organized, and Pro lets you pick the AI model. If you only do this kind of search now and then, AI Mode is probably enough."
+        ]
       },
       {
-        h2: "Where Google Still Dominates",
-        paragraphs: [
-          "For all of Perplexity's strengths, there are entire categories of search where Google is still the only real choice. Local search is the most obvious: 'pizza near me,' 'dentists in Brooklyn,' 'what time does Target close' — these require real-time local index integration with Maps, business listings, and hours. Perplexity cannot compete here.",
-          "Shopping search is another Google stronghold. Google Shopping integrates with merchant feeds, shows real-time pricing, and lets you compare products across retailers. If you're looking to buy something, Google remains the best starting point. Similarly, image search, video search (YouTube), and news search are all areas where Google's breadth and index size give it an insurmountable advantage.",
-          "Navigational queries — where you want to go directly to a specific website — are also much better served by Google. If you type 'gmail' or 'amazon', you want a direct link. Perplexity will give you an explanation of what Gmail is, which is rarely helpful.",
-        ],
+        "h2": "Traffic: How Big Is Perplexity Compared with Google?",
+        "paragraphs": [
+          "Google is far bigger. StatCounter figures from mid-2026 put it at about 90% of the world's search engine market. Perplexity isn't usually counted in that chart, because it is grouped with AI assistants.",
+          "Outside estimates put Google at roughly 14 billion searches a day. Reports put Perplexity at about 780 million questions a month, and Similarweb's estimate for May 2026 was about 138 million visits.",
+          "Treat these as rough numbers. They come from different companies that count in different ways. The overall picture is still clear: Perplexity is a useful specialist tool, not a mass replacement for Google."
+        ]
       },
       {
-        h2: "Privacy: Perplexity Has an Edge",
-        paragraphs: [
-          "Google's business model is built on advertising, which means collecting significant amounts of user data to build detailed behavioral profiles. Every search you perform on Google is logged and used to personalize ads across Google's network. This is the trade-off for free, unlimited access to the world's best search engine.",
-          "Perplexity collects less data than Google, though it's not a privacy-first product like DuckDuckGo. For users who want maximum privacy with AI search capabilities, tools like Brave Search (which has its own AI answer layer) may be worth considering. Perplexity's Pro plan gives you access to more powerful models, but doesn't change the underlying data practices significantly.",
-          "If privacy is your top priority, neither Google nor Perplexity is the ideal choice, but Perplexity's smaller ad infrastructure and newer data model make it somewhat less aggressive about personal data collection.",
-        ],
+        "h2": "Which Is More Accurate?",
+        "paragraphs": [
+          "Neither is always right. Perplexity can point to a real source but describe it wrongly. Google's AI Overviews can make the same kind of mistake, while the normal links below leave the judging to you.",
+          "Perplexity makes checking easier because each claim has a source next to it. Click the ones that matter and make sure the page really says what the answer claims.",
+          "For health, legal or money decisions, go to the original source with either tool. An official website or a qualified person should have the final word."
+        ]
       },
       {
-        h2: "The SEO Spam Problem Driving Users Away from Google",
-        paragraphs: [
-          "One of the most cited reasons people are switching to Perplexity is the declining quality of Google Search results. Over the past few years, Google's results have become increasingly saturated with low-quality, AI-generated content farms, affiliate spam, and pages optimized purely for search rankings rather than user value. Studies from academic researchers have documented measurable quality degradation in Google's top results across informational queries.",
-          "Google's core algorithm updates — Helpful Content, SpamBrain, and others — have attempted to combat this, with mixed success. For highly competitive query categories like 'best [product]' reviews or 'how to [task]', the top results are disproportionately dominated by affiliate marketers rather than genuine expert sources. Users who remember Google from 2010 often describe today's results as frustratingly noisy by comparison.",
-          "Perplexity sidesteps this problem by design. Rather than ranking pages by SEO signals, it synthesizes authoritative content from across the web and presents conclusions. A site that has gamed its way to a top Google ranking doesn't automatically become a source Perplexity quotes if the content isn't substantive. This makes Perplexity feel cleaner and more trustworthy for informational queries — which is precisely why it's gaining ground.",
-        ],
+        "h2": "Price: Do You Need Perplexity Pro?",
+        "paragraphs": [
+          "Google Search is free and paid for by ads. Perplexity is also free for basic use.",
+          "Perplexity Pro is listed at $20/month, or $200 for a year. It raises the limits and adds more advanced research tools and a choice of AI models. Perplexity Max costs $200/month and is meant for very heavy use.",
+          "Most people should stay on the free plan. Pro makes sense if you research every week for work or study and keep running into the limits."
+        ]
       },
       {
-        h2: "Perplexity Pro vs Google's Free Tier: Is the Upgrade Worth It?",
-        paragraphs: [
-          "Perplexity's free tier is genuinely useful — you get real-time web access, sourced answers, and follow-up questions with no hard limit on standard searches. The Pro plan at $20/month unlocks access to more powerful underlying models (GPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro), higher limits on image generation, unlimited file uploads for document analysis, and Perplexity Spaces for organizing multi-session research projects.",
-          "For most casual users, the free tier is sufficient. The Pro upgrade makes sense if you do heavy research daily, want the option to use frontier models for complex queries, or regularly analyze uploaded documents and PDFs. Researchers, analysts, writers, and consultants tend to find the Pro plan earns its keep quickly. Students doing dissertation-level research in particular benefit from the deeper sourcing and document analysis capabilities.",
-          "Google, of course, is entirely free — and Google One AI Premium ($20/month) gives you Gemini Advanced, which adds AI to Google Workspace rather than improving core Search. If you're choosing between Perplexity Pro and Google One AI Premium at the same price point, Perplexity Pro delivers more directly useful AI search enhancement for most users.",
-        ],
-      },
-      {
-        h2: "Real-Time Information: How Fresh Are the Results?",
-        paragraphs: [
-          "Both Perplexity and Google provide real-time information, but they access it differently. Google crawls and indexes the web continuously, meaning breaking news can appear in Google Search within minutes of publication. Perplexity queries the live web at the time of your search, pulling from sources indexed in real time — so it also provides current information, but the quality of the sourced answer depends on what's been published and indexed at that moment.",
-          "For breaking news specifically, Google News remains the stronger choice — it aggregates from thousands of vetted news publishers with timestamps, and Google's relationship with major news organizations ensures fast indexing. Perplexity handles news well for context and background, but it's not a replacement for a dedicated news feed.",
-          "For research on fast-moving topics — AI model benchmarks, financial results, recent studies, sports statistics — Perplexity performs excellently, often pulling data from the most recent available sources and presenting it in a synthesized format that would take you much longer to assemble manually from Google.",
-        ],
-      },
-      {
-        h2: "How to Use Both Tools Together (The Power User Approach)",
-        paragraphs: [
-          "The most effective search workflow in 2026 isn't choosing one tool — it's knowing which to reach for first. Use Perplexity as your default for any question that starts with 'how', 'why', 'what is', 'compare', or 'explain'. These are informational queries where Perplexity's synthesis model saves you the most time. Use Google first for anything local ('near me'), navigational ('website login'), visual ('images of'), or commercial ('buy', 'price', 'reviews of').",
-          "Many power users have set Perplexity as their browser's default search engine and only switch to Google when they need local results, shopping, or images. After two to three weeks of this workflow, most users report spending significantly less time reading through irrelevant search results and finding better-quality answers faster.",
-          "The two tools also complement each other on deep research: start with Perplexity to get a structured understanding of a topic with cited sources, then use those source URLs directly in Google to find additional related content, primary research papers, and expert opinion pieces. This combination is more powerful than either tool used alone.",
-        ],
-      },
-      {
-        h2: "Speed Comparison: How Fast Does Each Tool Respond?",
-        paragraphs: [
-          "Raw speed is one area where Google still has a clear, measurable advantage. A standard Google Search returns results in under one second — often in 200–400 milliseconds. This near-instant response is the result of decades of infrastructure investment, pre-computed rankings, and edge caching that serves billions of queries daily with extraordinary efficiency. For quick lookups — a word definition, a conversion, a sports score — Google's speed feels effortless.",
-          "Perplexity operates on a fundamentally different model that requires more time. Rather than returning pre-ranked links, it must query the live web, retrieve and process multiple sources, and synthesize a coherent answer through a large language model — all in real time. The typical Perplexity response takes between 3 and 8 seconds depending on query complexity, the number of sources it consults, and server load at the time. For Pro users accessing frontier models like GPT-4o or Claude 3.5 Sonnet, response times can stretch to 10–15 seconds for complex multi-part questions.",
-          "In practice, 5–8 seconds feels fast when you receive a detailed, sourced, synthesis-quality answer — and painfully slow when you just want a quick fact. The takeaway: for high-stakes research queries where quality matters more than speed, Perplexity's latency is completely acceptable. For rapid-fire lookups during a busy workday, Google's instant responses are hard to beat. Speed should inform which tool you reach for based on context, not which one you use exclusively.",
-        ],
-      },
-      {
-        h2: "Accuracy: How the Two Approaches Differ",
-        paragraphs: [
-          "Google's Knowledge Graph is strong on structured factual queries: dates, statistics, conversions, and entity information come from curated data sources and appear almost instantly.",
-          "Perplexity is built for complex, multi-part research questions, the type where you'd normally need to read several articles. It can still make mistakes, such as citing a source that doesn't contain the exact claim or presenting outdated information as current. Its citations make those errors easier to catch, because you can click through and check the source yourself.",
-          "Google's AI Overviews can also get things wrong, even when the ranked results beneath them are reliable. Treat both tools as research starting points rather than ground truth for critical decisions.",
-        ],
-      },
-      {
-        h2: "Best Use Cases: When Each Tool Wins Definitively",
-        paragraphs: [
-          "Certain query types have a clear winner. Perplexity is definitively better for: academic and scientific research (synthesizing findings across studies), technical how-to questions (detailed step-by-step explanations with context), comparative analyses ('what are the differences between X and Y'), understanding complex topics quickly, and any situation where you'd otherwise need to open and read multiple articles. Writers, researchers, students, developers, analysts, and consultants fall into this camp — people whose work involves regular deep information gathering.",
-          "Google is definitively better for: local business search and directions, real-time event information (weather, traffic, sports scores), product shopping and price comparison, image and video search, navigating to specific websites, finding downloadable files, and any query that benefits from the breadth of a 100+ billion page index. If you're trying to find a specific page you remember visiting, discover local services, or compare product prices across retailers, Google's structured search interface is the right tool.",
-          "A third category — current news and breaking events — is more nuanced. Google News surfaces breaking stories faster due to direct relationships with news publishers and faster indexing. But Perplexity provides better context and background around news stories, pulling from multiple sources to give you a richer picture of what's happening and why it matters. For staying on top of a developing story over time, Perplexity's conversational follow-up capability is genuinely useful.",
-        ],
-      },
-      {
-        h2: "Pricing Deep Dive: Every Plan Compared",
-        paragraphs: [
-          "Google Search is completely free with no usage limits and no premium tier required for core search functionality. Google One AI Premium at $19.99/month bundles Gemini Advanced (Google's most powerful AI assistant), 2TB of Google Drive storage, and AI features within Gmail, Docs, and other Workspace apps. Crucially, this plan does not meaningfully improve the quality of Google Search itself — it's primarily a Workspace AI add-on with storage included. For users who don't need Workspace AI or extra storage, there's no Google Search upgrade worth paying for.",
-          "Perplexity's free tier covers unlimited standard searches with real-time web access — genuinely useful and sufficient for light-to-moderate daily research use. The Pro plan at $20/month (or $200/year, saving $40) unlocks: access to frontier models (GPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro, Sonar Large) for more sophisticated queries; unlimited file and image uploads for document analysis; higher image generation limits; Perplexity Spaces for organizing persistent research projects; and API access for developers. A Pro plan is also available for teams, with centralized billing and management features.",
-          "The value comparison at $20/month is clearly in Perplexity's favor for heavy research users. Google One AI Premium gives you AI-enhanced Workspace tools but doesn't improve your core search experience. Perplexity Pro directly upgrades the quality of every research query you run. For anyone doing more than casual browsing — writers, students, analysts, developers, consultants — the Perplexity Pro ROI is easy to justify against saved research time.",
-        ],
-      },
-      {
-        h2: "What's New in 2026: Latest Updates to Both Platforms",
-        paragraphs: [
-          "2026 has brought significant changes to both platforms. Perplexity launched Perplexity Assistant, a more proactive AI companion that can take actions on your behalf — booking appointments, managing files, and executing multi-step tasks beyond pure search. The platform also expanded its Spaces feature to allow collaborative research projects where teams can share and build on AI-curated research together. Model support has grown, with Perplexity now routing queries to the best-fit model based on query type rather than requiring manual model selection on the Pro tier.",
-          "Google has accelerated the rollout of AI Overviews globally, now appearing at the top of results for an estimated 20% of all queries. Google also launched a deeper integration of Gemini into core Search, allowing conversational follow-up questions directly within the search interface without leaving the results page. Google Lens has improved significantly, now offering detailed AI explanations for images and real-world objects identified through your camera. These updates show Google is taking the AI search threat seriously, though the improvements are iterative rather than architectural.",
-          "The competitive gap between the two platforms in pure research quality has narrowed slightly as Google's AI features mature — but Perplexity's citation model, conversational depth, and focus on research workflows remain differentiators that Google's ad-supported, link-first architecture makes difficult to fully replicate. The 2026 landscape suggests the two tools are diverging into complementary specializations rather than converging into a single winner.",
-        ],
-      },
+        "h2": "For Website Owners: Ranking in Perplexity vs Google",
+        "paragraphs": [
+          "Google ranks pages in a list, and you can track your position for each search in Google Search Console. Perplexity picks a few sources for each answer, so the goal is to be cited rather than to be number one.",
+          "Similar work helps with both. Answer the question clearly near the top, use plain headings, keep facts current, and show where your information comes from.",
+          "Because Google sends far more visitors overall, it should still come first for most websites. Treat mentions in Perplexity as a bonus."
+        ]
+      }
     ],
-    pickTool1: {
-      heading: "Choose Perplexity if you...",
-      reasons: [
-        "Do research that requires synthesizing information from multiple sources",
-        "Ask complex, multi-part questions that need thorough answers",
-        "Want clearly cited sources without opening 10 browser tabs",
-        "Follow up on technical, academic, or professional questions",
-        "Are frustrated by SEO spam cluttering Google results",
-      ],
+    "pickTool1": {
+      "heading": "Choose Perplexity If...",
+      "reasons": [
+        "You want one answer with sources, not a list of links",
+        "You compare options or research topics often",
+        "You like asking follow-up questions",
+        "You want to choose which AI model answers"
+      ]
     },
-    pickTool2: {
-      heading: "Choose Google if you...",
-      reasons: [
-        "Need local search (restaurants, businesses, directions, hours)",
-        "Shop for products and want price comparisons",
-        "Search for images, videos, or news",
-        "Want navigational links to specific websites",
-        "Need the most comprehensive coverage of niche or obscure topics",
-      ],
+    "pickTool2": {
+      "heading": "Choose Google If...",
+      "reasons": [
+        "You are looking for a place, a product or a website",
+        "You want images, videos, maps or live news",
+        "You want the fastest answer to a simple question",
+        "You want AI answers without using another service",
+        "You prefer to judge the sources yourself"
+      ]
     },
-    recommendationSummary:
-      "The honest answer is that you should use both — and most power users already do. Perplexity is now the better tool for research, learning, and complex questions. Google is still essential for local, shopping, navigational, and multimedia search. Set Perplexity as your default for research-mode browsing and keep Google bookmarked for the use cases where its breadth still wins. Perplexity's free tier is genuinely excellent and we recommend trying it for two weeks before deciding.",
-    faqs: [
+    "recommendationSummary": "Keep Google as your everyday search engine and use Perplexity for deeper questions. Try Google's AI Mode first if you don't want another account. If you end up opening five tabs to answer one question, that is a good moment to try Perplexity.",
+    "faqs": [
       {
-        question: "Is Perplexity AI accurate and trustworthy?",
-        answer:
-          "Perplexity is generally accurate for most queries, but no AI search tool is infallible. The key advantage is that Perplexity cites its sources, so you can verify any specific claim. For critical decisions — medical, legal, financial — always verify with primary sources. Use Perplexity for research and discovery, not as a definitive oracle.",
+        "question": "Is Perplexity better than Google?",
+        "answer": "For research questions where you want a written answer with sources, it often is. For local search, shopping, images and finding websites, Google is better."
       },
       {
-        question: "Is Perplexity AI free to use?",
-        answer:
-          "Yes, Perplexity offers a free tier with real-time web access and unlimited basic searches. The Pro plan ($20/month) unlocks access to more powerful AI models (GPT-4o, Claude, Gemini), deeper research capabilities, file uploads, and higher usage limits. The free tier is sufficient for most users.",
+        "question": "What is the difference between Perplexity and Google?",
+        "answer": "Google mainly gives you links to web pages. Perplexity reads several pages and writes one answer with sources. Google's AI Mode now does something similar."
       },
       {
-        question: "Can Perplexity replace Google entirely?",
-        answer:
-          "For many research-focused users, Perplexity has become their primary search tool — but replacing Google entirely is difficult because of Google's dominance in local search, shopping, images, and video. A practical approach is using Perplexity as your default for informational queries and keeping Google for navigational and local searches.",
+        "question": "Is Perplexity free?",
+        "answer": "Yes. The free plan covers basic searches. Pro is listed at $20/month and adds higher limits and advanced features."
       },
-    ],
+      {
+        "question": "Can Perplexity replace Google?",
+        "answer": "Not completely for most people. You will still want Google for maps, local businesses, shopping and quick visits to a website."
+      },
+      {
+        "question": "Does Perplexity get more traffic than Google?",
+        "answer": "No. Google is many times larger. It has about 90% of the search engine market, while Perplexity had about 138 million visits in May 2026, according to a Similarweb estimate."
+      }
+    ]
   },
 
   // ─────────────────────────────────────────────────────────────────
@@ -1038,153 +974,164 @@ export const comparisons: ComparisonData[] = [
   // 7. ChatGPT vs Google Search
   // ─────────────────────────────────────────────────────────────────
   {
-    slug: "chatgpt-vs-google",
-    metaTitle: "ChatGPT vs Google Search (2026): Can AI Replace Google?",
-    metaDescription:
-      "ChatGPT vs Google Search compared in 2026. We break down when AI chat wins over traditional search, and where Google is still irreplaceable for everyday use.",
-    canonicalPath: "/compare/chatgpt-vs-google",
-    h1: "ChatGPT vs Google Search (2026): Can AI Replace Google?",
-    verdict: "Use Both — They Solve Different Problems",
-    verdictWinner: "tie",
-    tool1: {
-      name: "ChatGPT",
-      tagline: "OpenAI's AI chatbot that synthesizes answers from its training",
-      pricing: "$20/month (Plus) · Free tier available",
-      freeTier: "Yes – GPT-4o mini with limited GPT-4o access",
-      speed: "Fast (~3–5 seconds)",
-      bestFor: "Research, writing help, explanation, coding, brainstorming",
-      rating: 4.5,
-      pros: [
-        "Synthesizes answers in natural language — no link-clicking required",
-        "Conversational follow-up lets you drill deeper instantly",
-        "Excellent for complex, multi-part research questions",
-        "Helps with writing, editing, summarizing, and analysis",
-        "No ads, no SEO spam — clean signal-to-noise ratio",
-        "Can generate code, images (DALL-E), and analyze documents",
-        "Web browsing available on Plus for current information",
+    "slug": "chatgpt-vs-google",
+    "metaTitle": "ChatGPT vs Google Search (2026): Which Is Better for What?",
+    "metaDescription": "Is ChatGPT better than Google? See which to use for facts, shopping, local search and research, how accurate each one is, and how many people use them.",
+    "canonicalPath": "/compare/chatgpt-vs-google",
+    "h1": "ChatGPT vs Google Search: Which Should You Use in 2026?",
+    "verdict": "Use both. Google is better for finding things: places, products, websites and fresh news. ChatGPT is better for working things out: explaining, comparing, planning and writing. If you can keep only one for search, keep Google.",
+    "verdictWinner": "tie",
+    "tool1": {
+      "name": "ChatGPT",
+      "tagline": "An AI assistant that can also search the web",
+      "pricing": "Free · Go $8/month · Plus $20 · Pro from $100",
+      "freeTier": "Yes — with limits on some features",
+      "speed": "Takes a few seconds, longer when it searches",
+      "bestFor": "Explaining, planning, writing and comparing options",
+      "rating": 4.5,
+      "pros": [
+        "Explains things in plain language",
+        "Remembers the conversation, so follow-ups are easy",
+        "Can write, plan and analyze as well as search",
+        "Shows links when it searches the web",
+        "Works with files and images you upload"
       ],
-      cons: [
-        "No local search (restaurants, businesses, maps, hours)",
-        "No shopping search or price comparison",
-        "Can hallucinate — confident but sometimes wrong",
-        "Less reliable for obscure, niche, or very recent topics",
-        "Doesn't index the full web — may miss specialist sources",
-        "Free tier limits GPT-4o usage",
+      "cons": [
+        "Can sound sure and still be wrong",
+        "Weaker for maps, directions and local details",
+        "Free and Go plans may show ads",
+        "Slower than Google for quick facts"
       ],
-      ctaUrl: "https://chat.openai.com",
-      ctaLabel: "Try ChatGPT Free",
+      "ctaUrl": "https://chatgpt.com",
+      "ctaLabel": "Try ChatGPT Free"
     },
-    tool2: {
-      name: "Google Search",
-      tagline: "The world's most comprehensive search engine, completely free",
-      pricing: "Free",
-      freeTier: "Yes – completely free, no limits",
-      speed: "Very fast (~1–2 seconds)",
-      bestFor: "Local search, shopping, navigational queries, images, news",
-      rating: 4.4,
-      pros: [
-        "Indexes hundreds of billions of web pages",
-        "Unmatched local search (Maps, businesses, hours, directions)",
-        "Shopping search with real-time prices across retailers",
-        "Image, video, and news search",
-        "AI Overviews for quick synthesized answers",
-        "Completely free with zero usage limits",
-        "Trusted for over 25 years — established authority signals",
+    "tool2": {
+      "name": "Google Search",
+      "tagline": "The biggest search engine, now with AI answers built in",
+      "pricing": "Free, supported by ads",
+      "freeTier": "Yes — free to use",
+      "speed": "Almost instant for normal results; AI Mode takes a little longer",
+      "rating": 4.5,
+      "ctaUrl": "https://www.google.com",
+      "ctaLabel": "Use Google Search",
+      "bestFor": "Quick facts, places, products, news and finding websites",
+      "pros": [
+        "Fastest way to reach a specific website",
+        "Best for maps, opening hours and local businesses",
+        "Image, video, news and shopping results",
+        "AI Overviews and AI Mode for longer questions",
+        "Shows many sources, so you can compare them"
       ],
-      cons: [
-        "Search results increasingly cluttered with ads and SEO content",
-        "Requires clicking multiple links to synthesize information",
-        "AI Overviews have faced accuracy criticism",
-        "Doesn't help with writing, coding, or creative tasks",
-        "Heavy data collection and behavioral profiling",
-        "Poor at answering complex reasoning or multi-step questions",
-      ],
-      ctaUrl: "https://google.com",
-      ctaLabel: "Use Google Search",
+      "cons": [
+        "Ads can take up a lot of the page",
+        "You often have to open several pages",
+        "AI Overviews can contain mistakes",
+        "Not built for long writing or planning tasks"
+      ]
     },
-    introSections: [
+    "introSections": [
       {
-        h2: "The Question Everyone Is Asking in 2026",
-        paragraphs: [
-          "Two years ago, asking whether ChatGPT could replace Google would have seemed absurd. Today, millions of people use ChatGPT as their first stop for information instead of opening a search engine. The question is no longer hypothetical — it's a real daily decision that professionals, students, and casual users make dozens of times per day.",
-          "The honest answer is that ChatGPT and Google are not replacements for each other — they're complementary tools that excel at fundamentally different types of tasks. But understanding exactly when each one is better can save significant time and frustration. Using the wrong tool for a given task is one of the most common productivity mistakes in the AI era.",
-          "This comparison will help you build an intuition for which tool to reach for in any given situation — and explain why the idea of one fully replacing the other misunderstands what both tools actually do.",
-        ],
-      },
+        "h2": "What Is the Difference Between ChatGPT and Google?",
+        "paragraphs": [
+          "Google is a search engine. It helps you find pages, places and products. ChatGPT is an assistant. You tell it what you need, and it writes a reply that you can keep refining.",
+          "Each has moved toward the other. ChatGPT can search the web and show its sources. Google shows AI Overviews on many searches and has an AI Mode for longer questions.",
+          "So the useful question isn't which one wins overall. It is which one to open for the job in front of you."
+        ]
+      }
     ],
-    deepDiveSections: [
+    "deepDiveSections": [
       {
-        h2: "What ChatGPT Does Better",
-        paragraphs: [
-          "ChatGPT's core advantage is synthesis. When you have a complex, multi-part question that would traditionally require you to open five browser tabs, read through each article, and manually connect the insights, ChatGPT does that work for you in seconds. 'Explain the pros and cons of different database indexing strategies for high-write workloads' gets a comprehensive, structured answer immediately. On Google, the same query requires clicking several links and synthesizing the results yourself.",
-          "For tasks that involve doing something rather than just finding something — writing a cover letter, summarizing a document, explaining a concept, generating code, brainstorming ideas, or analyzing a piece of text — ChatGPT is categorically more capable than Google. Google cannot write your email, refactor your code, or explain why your business strategy has a flaw. ChatGPT can.",
-          "The conversational interface is also a major advantage for exploratory learning. You can ask a follow-up, request more detail on a specific point, ask for a simpler explanation, or take the conversation in a new direction — all without starting over. This iterative refinement is something Google's link-based interface cannot match.",
-        ],
+        "h2": "Which to Use for Common Tasks",
+        "paragraphs": [
+          "Open Google when you want to find something: a restaurant nearby, a company's website, today's match score, a product price, a map or a photo.",
+          "Open ChatGPT when you want to work something out: understand a letter, plan a trip, compare two phone contracts, fix a formula or rewrite an email.",
+          "Some jobs use both. You might ask ChatGPT to build a travel plan, then use Google to check opening hours, prices and directions before you book."
+        ]
       },
       {
-        h2: "What Google Still Does Better",
-        paragraphs: [
-          "For navigational queries — where you want to go to a specific website — Google is faster and more direct. Searching 'gmail' gets you to Gmail instantly. ChatGPT might explain what Gmail is. For finding the official documentation page for a specific library, the source code for a project, or the official contact page of a company, Google's index is incomparably better.",
-          "Local search is entirely Google's domain. 'Dentists near me accepting new patients,' 'Italian restaurants open now in Chicago,' 'what time does Home Depot close' — these queries require real-time business data, location services, and review aggregation that ChatGPT simply doesn't have. Google Maps integration makes local search deeply practical in a way no AI chatbot currently matches.",
-          "Shopping research — comparing prices across retailers, checking product specifications, reading structured review data — is another Google stronghold. Google Shopping integrates with merchant feeds to show real-time pricing and stock levels. For any purchase decision, starting with Google remains the more practical choice. Similarly, image search, video search through YouTube, and news search all remain areas where Google's breadth is unbeatable.",
-        ],
+        "h2": "Is ChatGPT More Accurate Than Google?",
+        "paragraphs": [
+          "Not as a rule. ChatGPT can give a wrong answer in a confident tone. That is more likely with exact numbers, quotes, recent events and little-known topics.",
+          "Google's normal results don't give one answer. They give you sources, and you decide which to trust. Its AI Overviews are different: they write an answer for you, and they can be wrong too.",
+          "A good habit is to ask ChatGPT to search the web and show its sources. Then open the links behind any fact you plan to rely on. For health, legal and money questions, go to an official source or a professional."
+        ]
       },
       {
-        h2: "Accuracy and Trust: The Most Important Difference",
-        paragraphs: [
-          "Google links to sources. ChatGPT generates text. This is a critical distinction for how you should evaluate results from each tool. A Google result links you to an authoritative source — a government website, a peer-reviewed paper, a company's official announcement — where you can assess the primary evidence yourself. ChatGPT synthesizes information and presents it as prose, making it less transparent about where specific claims come from.",
-          "ChatGPT can hallucinate — stating false information confidently and fluently. This is rare for common factual queries but becomes more likely for obscure topics, recent events, or specific statistics. Google can surface low-quality or misleading content too, but the source is explicit and evaluable. For high-stakes decisions (medical, legal, financial), always verify with primary sources regardless of which tool surfaces the information.",
-          "ChatGPT Plus's web browsing helps significantly — it can cite sources and pull current data from the web. But for pure factual reliability on specific claims, Google's source-linked model remains the more auditable choice.",
-        ],
+        "h2": "Current News and Local Search",
+        "paragraphs": [
+          "Google is still the better choice for things that change by the hour. It has live news, weather, scores, traffic and business details in one place.",
+          "ChatGPT can look up current information, but it takes longer and may use fewer sources. OpenAI itself warns that search results can be incomplete or out of date.",
+          "For anything near you, Google Maps data makes a big difference. Reviews, photos, opening hours and directions are hard to replace with a chat reply."
+        ]
       },
       {
-        h2: "The Practical Division of Labor",
-        paragraphs: [
-          "Most power users in 2026 have settled into a natural division: Google for finding things, ChatGPT for understanding and doing things. If you want to navigate to a specific resource, find a local service, compare prices, or discover what sources exist on a topic — use Google. If you want to understand a complex topic, write something, analyze information you already have, or work through a problem — use ChatGPT.",
-          "A useful mental model: Google is better at retrieval, ChatGPT is better at reasoning. Both have overlap in the middle (both can answer factual questions), but their edges are distinctly different. Recognizing this division dramatically increases the efficiency of using both tools.",
-          "For students and researchers, a common workflow is starting with ChatGPT for an overview and framework, then using Google to find primary sources and specific data to verify and deepen the understanding. This combination leverages the strengths of each tool and avoids their respective weaknesses.",
-        ],
+        "h2": "Shopping, Ads and Price",
+        "paragraphs": [
+          "Both can help you shop. Google shows prices from many stores. ChatGPT can suggest products and explain the trade-offs, which helps when you don't know what to look for yet.",
+          "Google Search is free and paid for by ads. ChatGPT has a free plan, and OpenAI says ads may appear on its Free and Go plans. It also says ads don't influence ChatGPT's answers.",
+          "Paid ChatGPT plans start at $8/month for Go and $20/month for Plus. You don't need one just to search. Paying makes sense if you use ChatGPT heavily for work."
+        ]
       },
+      {
+        "h2": "How Many People Use ChatGPT Compared with Google?",
+        "paragraphs": [
+          "Google is still much bigger for search. StatCounter figures from mid-2026 put it at about 90% of the search engine market, and outside estimates suggest around 14 billion searches a day.",
+          "ChatGPT is growing quickly. OpenAI has reported around 1.2 billion weekly users as of October 2026. But many of those chats are for writing, coding or advice, not searching.",
+          "That is why estimates vary so much. Ahrefs put ChatGPT at about 12% of Google's search volume in early 2026, while other studies give much lower figures. It depends on which chats count as a search."
+        ]
+      },
+      {
+        "h2": "ChatGPT vs Google AI Mode",
+        "paragraphs": [
+          "If you like the way ChatGPT answers but want Google's data behind it, try AI Mode. It handles longer questions, lets you ask follow-ups, and links to websites.",
+          "ChatGPT still has the advantage once you have your answer and want to do something with it, such as turning it into a plan, a table, a letter or a lesson.",
+          "Trying AI Mode costs nothing, so use it for a week alongside ChatGPT. You will quickly see which one fits your habits."
+        ]
+      }
     ],
-    pickTool1: {
-      heading: "Use ChatGPT when you...",
-      reasons: [
-        "Need to synthesize information from multiple sources into one answer",
-        "Are writing, editing, summarizing, or creating content",
-        "Want to explore a topic conversationally with follow-up questions",
-        "Need coding help, debugging, or technical explanations",
-        "Are brainstorming, planning, or working through a problem",
-      ],
+    "pickTool1": {
+      "heading": "Choose ChatGPT If...",
+      "reasons": [
+        "You want something explained in simple words",
+        "You are planning, comparing or making a decision",
+        "You want help writing or editing",
+        "You have follow-up questions",
+        "You want to work with your own files"
+      ]
     },
-    pickTool2: {
-      heading: "Use Google when you...",
-      reasons: [
-        "Need local search — restaurants, businesses, maps, hours",
-        "Are shopping and want real-time prices across retailers",
-        "Want to navigate to a specific website or official resource",
-        "Need image, video (YouTube), or news search",
-        "Want explicitly sourced, verifiable information",
-      ],
+    "pickTool2": {
+      "heading": "Choose Google If...",
+      "reasons": [
+        "You need a specific website",
+        "You are looking for a place or directions",
+        "You want live news, scores or prices",
+        "You want images or videos",
+        "You want to compare several sources yourself"
+      ]
     },
-    recommendationSummary:
-      "Don't choose between them — use both strategically. Set ChatGPT (or a similar AI assistant) as your default for research, writing, coding, and learning tasks. Keep Google as your go-to for local, shopping, navigational, and multimedia queries. The professionals getting the most value from AI in 2026 aren't replacing Google with ChatGPT — they're using each for what it genuinely does better, which means they spend less time searching and more time actually working.",
-    faqs: [
+    "recommendationSummary": "Think of Google as the place to find things and ChatGPT as the place to work with them. Most people get the best results by using both. Whichever you use, check the source before you act on anything important.",
+    "faqs": [
       {
-        question: "Is ChatGPT more accurate than Google for factual questions?",
-        answer:
-          "Not necessarily. Google links to primary sources which you can evaluate directly. ChatGPT synthesizes information and can occasionally hallucinate — stating false facts confidently. For common, well-documented facts, ChatGPT is usually accurate. For obscure topics, recent events, or specific statistics, Google's source-linked results are more reliably verifiable. ChatGPT Plus's web browsing improves accuracy significantly by citing live sources.",
+        "question": "Is ChatGPT better than Google?",
+        "answer": "It is better for explaining, planning and writing. Google is better for finding websites, places, products and live information. Most people should use both."
       },
       {
-        question: "Can ChatGPT do local search like Google Maps?",
-        answer:
-          "No. ChatGPT cannot access real-time business listings, opening hours, user reviews, or location-based data. For local search — finding nearby restaurants, checking if a store is open, getting directions — Google Maps and Google Search remain irreplaceable. This is one area where no current AI chatbot meaningfully competes with Google.",
+        "question": "Is ChatGPT more accurate than Google?",
+        "answer": "Not always. ChatGPT can state wrong facts with confidence. Google shows several sources, but its AI Overviews can also make mistakes. Check important facts at the source."
       },
       {
-        question: "Will AI replace Google Search in the future?",
-        answer:
-          "AI is transforming search, but complete replacement is unlikely in the near term. Google itself is integrating AI (AI Overviews, Gemini) into search results. The index-based model Google uses to crawl and rank the entire web remains foundational infrastructure that AI tools like ChatGPT don't replicate. What's more likely is a continued shift where AI handles synthesis and reasoning tasks while traditional search handles discovery and navigation.",
+        "question": "Can ChatGPT search the internet?",
+        "answer": "Yes. It can search the web and link to the sources it used."
       },
-    ],
+      {
+        "question": "Will ChatGPT replace Google?",
+        "answer": "It hasn't so far. Google still handles about 90% of the search engine market, but more people now ask an AI assistant some of the questions they used to type into Google."
+      },
+      {
+        "question": "Is ChatGPT free like Google?",
+        "answer": "ChatGPT has a free plan with limits on some features. Google Search is free to use. Both can show ads."
+      }
+    ]
   },
 
   // ─────────────────────────────────────────────────────────────────
